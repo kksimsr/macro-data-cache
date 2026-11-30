@@ -1,17 +1,17 @@
 # Data manifest
 
-Last run: **2026-11-29T10:50:37+00:00** · 97.4s · 0 errors, 12 warnings
+Last run: **2026-11-30T12:04:58+00:00** · 96.9s · 0 errors, 13 warnings
 
 | source | status | detail |
 |---|---|---|
-| `rbi_forward_book` | ok | n_months=166, parsed=162, last=2026-07, backfill_remaining=0, seconds=7.9 |
-| `rbi_wss` | ok | n_weeks=894, last=2026-11-20, backfill_remaining=0, seconds=4.9 |
-| `rbihub` | ok | 4 series, seconds=1.1 |
-| `nsdl_fpi` | ok | n=10, last=2026-10, backfill_remaining=19, seconds=28.7 |
-| `india_misc` | ok | seconds=8.4 |
-| `market` | ok | 27 series, seconds=43.0 |
-| `india_external` | ok | n=3, seconds=1.1 |
-| `official_rates` | ok | n=3, seconds=2.3 |
+| `rbi_forward_book` | ok | n_months=166, parsed=162, last=2026-07, backfill_remaining=0, seconds=7.8 |
+| `rbi_wss` | ok | n_weeks=894, last=2026-11-20, backfill_remaining=0, seconds=4.6 |
+| `rbihub` | ok | 4 series, seconds=0.5 |
+| `nsdl_fpi` | ok | n=10, last=2026-10, backfill_remaining=19, seconds=23.5 |
+| `india_misc` | ok | seconds=11.7 |
+| `market` | ok | 27 series, seconds=42.7 |
+| `india_external` | ok | n=3, seconds=0.4 |
+| `official_rates` | ok | n=3, seconds=5.8 |
 
 ## Warnings
 
@@ -21,7 +21,8 @@ Last run: **2026-11-29T10:50:37+00:00** · 97.4s · 0 errors, 12 warnings
 - *market* — DGS10 (US 10y CMT, daily) unavailable from FRED: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20) | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)
 - *market* — coverage gaps (8): DGS10, DGS2, DFII10, DFF, DTWEXBGS, BAMLEMCBPIOAS, TRESEGINM052N, RBINBIS — FRED-only series, no mirror exists; retried next run
 - *rbi_forward_book* — 143 months given up on after 3 confirmed-absent probes: 2001-06, 2001-07, 2001-08, 2001-09, 2001-10, 2001-11, 2001-12, 2002-01...
-- *rbihub* — sdmx-forward-premia-inter-bank stale: last obs 2026-06-30 (181d) — mirror lag, patch the tail from another route
+- *rbihub* — sdmx-indices-of-reer-neer-monthly stale: last obs 2026-08-31 (121d) — mirror lag, patch the tail from another route
+- *rbihub* — sdmx-forward-premia-inter-bank stale: last obs 2026-06-30 (182d) — mirror lag, patch the tail from another route
 - *nsdl_fpi* — 2021: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
 - *nsdl_fpi* — 2022: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
 - *nsdl_fpi* — 2023: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
