@@ -1,7 +1,7 @@
 {
-  "run_started_utc": "2026-12-01T19:43:58+00:00",
-  "run_finished_utc": "2026-12-01T19:45:21+00:00",
-  "duration_s": 83.6,
+  "run_started_utc": "2026-12-03T00:52:18+00:00",
+  "run_finished_utc": "2026-12-03T00:53:54+00:00",
+  "duration_s": 96.4,
   "sources": {
     "rbi_forward_book": {
       "status": "ok",
@@ -12,7 +12,7 @@
       "parsed": 163,
       "backfill_remaining": 0,
       "last": "2026-10",
-      "seconds": 7.8
+      "seconds": 7.7
     },
     "rbi_wss": {
       "status": "ok",
@@ -22,7 +22,7 @@
       "n_weeks": 894,
       "last": "2026-11-20",
       "backfill_remaining": 0,
-      "seconds": 4.2
+      "seconds": 5.1
     },
     "rbihub": {
       "status": "ok",
@@ -35,13 +35,13 @@
       "series": {
         "sdmx-indices-of-reer-neer-monthly": {
           "label": "REER/NEER 40- and 6-currency, monthly",
-          "n": 402,
-          "last": "2026-08-31"
+          "n": 403,
+          "last": "2026-09-30"
         },
         "sdmx-forward-premia-inter-bank": {
           "label": "USD/INR forward premia 1M/3M/6M",
-          "n": 399,
-          "last": "2026-06-30"
+          "n": 402,
+          "last": "2026-09-30"
         },
         "usd-sale-purchase": {
           "label": "RBI USD sale/purchase (spot intervention)",
@@ -54,7 +54,7 @@
           "last": "Sep"
         }
       },
-      "seconds": 1.5
+      "seconds": 2.0
     },
     "nsdl_fpi": {
       "status": "ok",
@@ -64,14 +64,14 @@
       "n": 11,
       "last": "2026-11",
       "backfill_remaining": 19,
-      "seconds": 12.0
+      "seconds": 20.1
     },
     "india_misc": {
       "status": "ok",
       "files": [
         "data/india/usdinr_option_iv_log.csv"
       ],
-      "seconds": 6.9
+      "seconds": 7.7
     },
     "market": {
       "status": "ok",
@@ -233,27 +233,27 @@
         },
         "brent_daily": {
           "label": "Brent crude, daily",
-          "n": 9137,
+          "n": 9142,
           "first": "1987-05-20",
-          "last": "2026-11-24"
+          "last": "2026-12-01"
         },
         "wti_daily": {
           "label": "WTI crude, daily",
-          "n": 9552,
+          "n": 9556,
           "first": "1986-01-02",
-          "last": "2026-11-24"
+          "last": "2026-12-01"
         },
         "vix_daily": {
           "label": "VIX close, daily",
-          "n": 9327,
+          "n": 9328,
           "first": "1990-01-02",
-          "last": "2026-11-30"
+          "last": "2026-12-01"
         },
         "gold_monthly": {
           "label": "Gold USD/oz, monthly",
-          "n": 2326,
+          "n": 2327,
           "first": "1833-01",
-          "last": "2026-10"
+          "last": "2026-11"
         },
         "us_cpi_monthly": {
           "label": "US CPI, monthly",
@@ -278,7 +278,7 @@
         "TRESEGINM052N",
         "RBINBIS"
       ],
-      "seconds": 42.1
+      "seconds": 43.1
     },
     "india_external": {
       "status": "ok",
@@ -303,7 +303,7 @@
         "data/india/fpi_monthly_rbi.csv"
       ],
       "n": 3,
-      "seconds": 1.2
+      "seconds": 1.6
     },
     "official_rates": {
       "status": "ok",
@@ -314,17 +314,17 @@
       ],
       "n": 3,
       "failed": [],
-      "seconds": 7.8
+      "seconds": 8.9
     }
   },
   "dq": {
     "errors": 0,
-    "warnings": 16,
+    "warnings": 14,
     "entries": [
       {
         "level": "note",
         "source": "india_misc",
-        "msg": "NSE IV: 1852 strike-legs captured, 2 with open interest"
+        "msg": "NSE IV: 1862 strike-legs captured, 3 with open interest"
       },
       {
         "level": "warn",
@@ -349,12 +349,12 @@
       {
         "level": "warn",
         "source": "market",
-        "msg": "fx_INR stale: last obs 2026-11-20 is 11d old (limit 10d)"
+        "msg": "fx_INR stale: last obs 2026-11-20 is 13d old (limit 10d)"
       },
       {
         "level": "note",
         "source": "market",
-        "msg": "FRED circuit breaker open after 111 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
+        "msg": "FRED circuit breaker open after 112 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
       },
       {
         "level": "warn",
@@ -387,24 +387,14 @@
         "msg": "894 weeks (units US$ mn, dated by as-on not publication); 0 new; ~0 to backfill"
       },
       {
-        "level": "warn",
+        "level": "note",
         "source": "rbihub",
-        "msg": "sdmx-indices-of-reer-neer-monthly stale: last obs 2026-08-31 (122d) \u2014 mirror lag, patch the tail from another route"
+        "msg": "sdmx-indices-of-reer-neer-monthly: 403 rows, last 2026-09-30"
       },
       {
         "level": "note",
         "source": "rbihub",
-        "msg": "sdmx-indices-of-reer-neer-monthly: 402 rows, last 2026-08-31"
-      },
-      {
-        "level": "warn",
-        "source": "rbihub",
-        "msg": "sdmx-forward-premia-inter-bank stale: last obs 2026-06-30 (183d) \u2014 mirror lag, patch the tail from another route"
-      },
-      {
-        "level": "note",
-        "source": "rbihub",
-        "msg": "sdmx-forward-premia-inter-bank: 399 rows, last 2026-06-30"
+        "msg": "sdmx-forward-premia-inter-bank: 402 rows, last 2026-09-30"
       },
       {
         "level": "note",
@@ -474,7 +464,7 @@
       {
         "level": "note",
         "source": "official_rates",
-        "msg": "ECB reference rates: 7148 days, 1999-01-04 to 2026-12-01, 6 currencies"
+        "msg": "ECB reference rates: 7149 days, 1999-01-04 to 2026-12-02, 6 currencies"
       },
       {
         "level": "note",
