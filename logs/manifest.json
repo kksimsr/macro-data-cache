@@ -1,7 +1,7 @@
 {
-  "run_started_utc": "2026-12-04T03:27:18+00:00",
-  "run_finished_utc": "2026-12-04T03:29:00+00:00",
-  "duration_s": 101.7,
+  "run_started_utc": "2026-12-05T11:01:00+00:00",
+  "run_finished_utc": "2026-12-05T11:02:33+00:00",
+  "duration_s": 93.0,
   "sources": {
     "rbi_forward_book": {
       "status": "ok",
@@ -12,17 +12,17 @@
       "parsed": 163,
       "backfill_remaining": 0,
       "last": "2026-10",
-      "seconds": 8.4
+      "seconds": 8.2
     },
     "rbi_wss": {
       "status": "ok",
       "files": [
         "data/rbi/fx_reserves_weekly.csv"
       ],
-      "n_weeks": 894,
-      "last": "2026-11-20",
+      "n_weeks": 895,
+      "last": "2026-11-27",
       "backfill_remaining": 0,
-      "seconds": 5.2
+      "seconds": 6.0
     },
     "rbihub": {
       "status": "ok",
@@ -64,12 +64,14 @@
       "n": 11,
       "last": "2026-11",
       "backfill_remaining": 19,
-      "seconds": 28.2
+      "seconds": 21.6
     },
     "india_misc": {
-      "status": "failed",
-      "error": "FetchError: india_misc: no sub-feed produced any output",
-      "seconds": 9.6
+      "status": "ok",
+      "files": [
+        "data/india/usdinr_option_iv_log.csv"
+      ],
+      "seconds": 9.7
     },
     "market": {
       "status": "ok",
@@ -243,9 +245,9 @@
         },
         "vix_daily": {
           "label": "VIX close, daily",
-          "n": 9329,
+          "n": 9330,
           "first": "1990-01-02",
-          "last": "2026-12-02"
+          "last": "2026-12-03"
         },
         "gold_monthly": {
           "label": "Gold USD/oz, monthly",
@@ -276,7 +278,7 @@
         "TRESEGINM052N",
         "RBINBIS"
       ],
-      "seconds": 44.7
+      "seconds": 42.4
     },
     "india_external": {
       "status": "ok",
@@ -301,7 +303,7 @@
         "data/india/fpi_monthly_rbi.csv"
       ],
       "n": 3,
-      "seconds": 0.6
+      "seconds": 0.4
     },
     "official_rates": {
       "status": "ok",
@@ -312,17 +314,22 @@
       ],
       "n": 3,
       "failed": [],
-      "seconds": 4.4
+      "seconds": 4.1
     }
   },
   "dq": {
-    "errors": 1,
+    "errors": 0,
     "warnings": 12,
     "entries": [
       {
+        "level": "note",
+        "source": "india_misc",
+        "msg": "NSE IV: 1774 strike-legs captured, 3 with open interest"
+      },
+      {
         "level": "warn",
         "source": "india_misc",
-        "msg": "NSE option chain unavailable this run (HTTP 403 for https://www.nseindia.com/api/option-chain-currency?symbol=USDINR) \u2014 IV history is append-only, a missed day is a permanent gap"
+        "msg": "very few strikes carry open interest \u2014 post-Apr-2024 liquidity is thin; treat IV-derived factors with suspicion"
       },
       {
         "level": "warn",
@@ -335,11 +342,6 @@
         "msg": "WPI 2011-12 base (needed for the pre-Apr-2023 splice) not found in the last 5 months \u2014 series may be discontinued"
       },
       {
-        "level": "error",
-        "source": "india_misc",
-        "msg": "source failed: FetchError: india_misc: no sub-feed produced any output"
-      },
-      {
         "level": "note",
         "source": "market",
         "msg": "FX mirror: 21 currencies; INR 13507 obs to 2026-11-23"
@@ -347,12 +349,12 @@
       {
         "level": "warn",
         "source": "market",
-        "msg": "fx_INR stale: last obs 2026-11-23 is 11d old (limit 10d)"
+        "msg": "fx_INR stale: last obs 2026-11-23 is 12d old (limit 10d)"
       },
       {
         "level": "note",
         "source": "market",
-        "msg": "FRED circuit breaker open after 113 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
+        "msg": "FRED circuit breaker open after 114 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
       },
       {
         "level": "warn",
@@ -382,7 +384,7 @@
       {
         "level": "note",
         "source": "rbi_wss_reserves",
-        "msg": "894 weeks (units US$ mn, dated by as-on not publication); 0 new; ~0 to backfill"
+        "msg": "895 weeks (units US$ mn, dated by as-on not publication); 1 new; ~0 to backfill"
       },
       {
         "level": "note",
@@ -462,7 +464,7 @@
       {
         "level": "note",
         "source": "official_rates",
-        "msg": "ECB reference rates: 7150 days, 1999-01-04 to 2026-12-03, 6 currencies"
+        "msg": "ECB reference rates: 7151 days, 1999-01-04 to 2026-12-04, 6 currencies"
       },
       {
         "level": "note",
