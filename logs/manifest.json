@@ -1,7 +1,7 @@
 {
-  "run_started_utc": "2026-12-05T11:01:00+00:00",
-  "run_finished_utc": "2026-12-05T11:02:33+00:00",
-  "duration_s": 93.0,
+  "run_started_utc": "2026-12-06T10:42:20+00:00",
+  "run_finished_utc": "2026-12-06T10:44:01+00:00",
+  "duration_s": 101.1,
   "sources": {
     "rbi_forward_book": {
       "status": "ok",
@@ -12,7 +12,7 @@
       "parsed": 163,
       "backfill_remaining": 0,
       "last": "2026-10",
-      "seconds": 8.2
+      "seconds": 8.3
     },
     "rbi_wss": {
       "status": "ok",
@@ -22,7 +22,7 @@
       "n_weeks": 895,
       "last": "2026-11-27",
       "backfill_remaining": 0,
-      "seconds": 6.0
+      "seconds": 5.1
     },
     "rbihub": {
       "status": "ok",
@@ -54,7 +54,7 @@
           "last": "Sep"
         }
       },
-      "seconds": 0.5
+      "seconds": 1.9
     },
     "nsdl_fpi": {
       "status": "ok",
@@ -64,14 +64,14 @@
       "n": 11,
       "last": "2026-11",
       "backfill_remaining": 19,
-      "seconds": 21.6
+      "seconds": 25.9
     },
     "india_misc": {
       "status": "ok",
       "files": [
         "data/india/usdinr_option_iv_log.csv"
       ],
-      "seconds": 9.7
+      "seconds": 8.5
     },
     "market": {
       "status": "ok",
@@ -245,9 +245,9 @@
         },
         "vix_daily": {
           "label": "VIX close, daily",
-          "n": 9330,
+          "n": 9331,
           "first": "1990-01-02",
-          "last": "2026-12-03"
+          "last": "2026-12-04"
         },
         "gold_monthly": {
           "label": "Gold USD/oz, monthly",
@@ -278,7 +278,7 @@
         "TRESEGINM052N",
         "RBINBIS"
       ],
-      "seconds": 42.4
+      "seconds": 43.1
     },
     "india_external": {
       "status": "ok",
@@ -303,7 +303,7 @@
         "data/india/fpi_monthly_rbi.csv"
       ],
       "n": 3,
-      "seconds": 0.4
+      "seconds": 1.7
     },
     "official_rates": {
       "status": "ok",
@@ -314,7 +314,7 @@
       ],
       "n": 3,
       "failed": [],
-      "seconds": 4.1
+      "seconds": 6.7
     }
   },
   "dq": {
@@ -349,12 +349,12 @@
       {
         "level": "warn",
         "source": "market",
-        "msg": "fx_INR stale: last obs 2026-11-23 is 12d old (limit 10d)"
+        "msg": "fx_INR stale: last obs 2026-11-23 is 13d old (limit 10d)"
       },
       {
         "level": "note",
         "source": "market",
-        "msg": "FRED circuit breaker open after 114 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
+        "msg": "FRED circuit breaker open after 115 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
       },
       {
         "level": "warn",
@@ -384,7 +384,7 @@
       {
         "level": "note",
         "source": "rbi_wss_reserves",
-        "msg": "895 weeks (units US$ mn, dated by as-on not publication); 1 new; ~0 to backfill"
+        "msg": "895 weeks (units US$ mn, dated by as-on not publication); 0 new; ~0 to backfill"
       },
       {
         "level": "note",
