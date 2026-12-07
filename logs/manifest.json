@@ -1,7 +1,7 @@
 {
-  "run_started_utc": "2026-12-06T10:42:20+00:00",
-  "run_finished_utc": "2026-12-06T10:44:01+00:00",
-  "duration_s": 101.1,
+  "run_started_utc": "2026-12-07T11:54:42+00:00",
+  "run_finished_utc": "2026-12-07T11:56:34+00:00",
+  "duration_s": 111.5,
   "sources": {
     "rbi_forward_book": {
       "status": "ok",
@@ -12,7 +12,7 @@
       "parsed": 163,
       "backfill_remaining": 0,
       "last": "2026-10",
-      "seconds": 8.3
+      "seconds": 9.7
     },
     "rbi_wss": {
       "status": "ok",
@@ -22,7 +22,7 @@
       "n_weeks": 895,
       "last": "2026-11-27",
       "backfill_remaining": 0,
-      "seconds": 5.1
+      "seconds": 5.4
     },
     "rbihub": {
       "status": "ok",
@@ -54,7 +54,7 @@
           "last": "Sep"
         }
       },
-      "seconds": 1.9
+      "seconds": 1.2
     },
     "nsdl_fpi": {
       "status": "ok",
@@ -64,14 +64,14 @@
       "n": 11,
       "last": "2026-11",
       "backfill_remaining": 19,
-      "seconds": 25.9
+      "seconds": 25.5
     },
     "india_misc": {
       "status": "ok",
       "files": [
         "data/india/usdinr_option_iv_log.csv"
       ],
-      "seconds": 8.5
+      "seconds": 7.0
     },
     "market": {
       "status": "ok",
@@ -263,9 +263,9 @@
         },
         "us_10y_monthly": {
           "label": "US 10y yield, monthly",
-          "n": 883,
-          "first": "1953-04-01",
-          "last": "2026-10-01"
+          "n": 884,
+          "first": "1953-04-06",
+          "last": "2026-11-06"
         }
       },
       "gaps": [
@@ -278,7 +278,7 @@
         "TRESEGINM052N",
         "RBINBIS"
       ],
-      "seconds": 43.1
+      "seconds": 42.4
     },
     "india_external": {
       "status": "ok",
@@ -303,7 +303,7 @@
         "data/india/fpi_monthly_rbi.csv"
       ],
       "n": 3,
-      "seconds": 1.7
+      "seconds": 1.2
     },
     "official_rates": {
       "status": "ok",
@@ -314,7 +314,7 @@
       ],
       "n": 3,
       "failed": [],
-      "seconds": 6.7
+      "seconds": 19.2
     }
   },
   "dq": {
@@ -324,7 +324,7 @@
       {
         "level": "note",
         "source": "india_misc",
-        "msg": "NSE IV: 1774 strike-legs captured, 3 with open interest"
+        "msg": "NSE IV: 3 strike-legs captured, 3 with open interest"
       },
       {
         "level": "warn",
@@ -349,12 +349,12 @@
       {
         "level": "warn",
         "source": "market",
-        "msg": "fx_INR stale: last obs 2026-11-23 is 13d old (limit 10d)"
+        "msg": "fx_INR stale: last obs 2026-11-23 is 14d old (limit 10d)"
       },
       {
         "level": "note",
         "source": "market",
-        "msg": "FRED circuit breaker open after 115 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
+        "msg": "FRED circuit breaker open after 116 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
       },
       {
         "level": "warn",
