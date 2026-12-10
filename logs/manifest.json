@@ -1,7 +1,7 @@
 {
-  "run_started_utc": "2026-12-09T15:15:47+00:00",
-  "run_finished_utc": "2026-12-09T15:17:41+00:00",
-  "duration_s": 114.2,
+  "run_started_utc": "2026-12-10T17:07:08+00:00",
+  "run_finished_utc": "2026-12-10T17:08:25+00:00",
+  "duration_s": 76.2,
   "sources": {
     "rbi_forward_book": {
       "status": "ok",
@@ -12,7 +12,7 @@
       "parsed": 163,
       "backfill_remaining": 0,
       "last": "2026-10",
-      "seconds": 8.1
+      "seconds": 7.7
     },
     "rbi_wss": {
       "status": "ok",
@@ -22,7 +22,7 @@
       "n_weeks": 895,
       "last": "2026-11-27",
       "backfill_remaining": 0,
-      "seconds": 7.4
+      "seconds": 4.6
     },
     "rbihub": {
       "status": "ok",
@@ -54,24 +54,19 @@
           "last": "Sep"
         }
       },
-      "seconds": 1.5
+      "seconds": 0.2
     },
     "nsdl_fpi": {
-      "status": "ok",
-      "files": [
-        "data/india/fpi_flows_monthly.csv"
-      ],
-      "n": 11,
-      "last": "2026-11",
-      "backfill_remaining": 19,
-      "seconds": 38.7
+      "status": "failed",
+      "error": "FetchError: NSDL unreachable: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "seconds": 10.7
     },
     "india_misc": {
       "status": "ok",
       "files": [
         "data/india/usdinr_option_iv_log.csv"
       ],
-      "seconds": 9.2
+      "seconds": 6.6
     },
     "market": {
       "status": "ok",
@@ -233,21 +228,21 @@
         },
         "brent_daily": {
           "label": "Brent crude, daily",
-          "n": 9142,
+          "n": 9147,
           "first": "1987-05-20",
-          "last": "2026-12-01"
+          "last": "2026-12-08"
         },
         "wti_daily": {
           "label": "WTI crude, daily",
-          "n": 9556,
+          "n": 9561,
           "first": "1986-01-02",
-          "last": "2026-12-01"
+          "last": "2026-12-08"
         },
         "vix_daily": {
           "label": "VIX close, daily",
-          "n": 9332,
+          "n": 9334,
           "first": "1990-01-02",
-          "last": "2026-12-07"
+          "last": "2026-12-09"
         },
         "gold_monthly": {
           "label": "Gold USD/oz, monthly",
@@ -264,8 +259,8 @@
         "us_10y_monthly": {
           "label": "US 10y yield, monthly",
           "n": 884,
-          "first": "1953-04-06",
-          "last": "2026-11-06"
+          "first": "1953-04-01",
+          "last": "2026-11-01"
         }
       },
       "gaps": [
@@ -278,7 +273,7 @@
         "TRESEGINM052N",
         "RBINBIS"
       ],
-      "seconds": 43.9
+      "seconds": 42.8
     },
     "india_external": {
       "status": "ok",
@@ -303,7 +298,7 @@
         "data/india/fpi_monthly_rbi.csv"
       ],
       "n": 3,
-      "seconds": 1.8
+      "seconds": 0.4
     },
     "official_rates": {
       "status": "ok",
@@ -314,17 +309,17 @@
       ],
       "n": 3,
       "failed": [],
-      "seconds": 3.7
+      "seconds": 3.2
     }
   },
   "dq": {
-    "errors": 0,
-    "warnings": 11,
+    "errors": 1,
+    "warnings": 6,
     "entries": [
       {
         "level": "note",
         "source": "india_misc",
-        "msg": "NSE IV: 1782 strike-legs captured, 4 with open interest"
+        "msg": "NSE IV: 1784 strike-legs captured, 4 with open interest"
       },
       {
         "level": "warn",
@@ -349,7 +344,7 @@
       {
         "level": "note",
         "source": "market",
-        "msg": "FRED circuit breaker open after 118 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
+        "msg": "FRED circuit breaker open after 119 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
       },
       {
         "level": "warn",
@@ -402,39 +397,9 @@
         "msg": "external-commercial-borrowings: 83 rows, last Sep"
       },
       {
-        "level": "warn",
+        "level": "error",
         "source": "nsdl_fpi",
-        "msg": "2021: postback refused (ConnectionError) \u2014 historical backfill needs a browser; the current year is unaffected"
-      },
-      {
-        "level": "warn",
-        "source": "nsdl_fpi",
-        "msg": "2022: postback refused (ConnectionError) \u2014 historical backfill needs a browser; the current year is unaffected"
-      },
-      {
-        "level": "warn",
-        "source": "nsdl_fpi",
-        "msg": "2023: postback refused (ConnectionError) \u2014 historical backfill needs a browser; the current year is unaffected"
-      },
-      {
-        "level": "warn",
-        "source": "nsdl_fpi",
-        "msg": "2024: postback refused (ConnectionError) \u2014 historical backfill needs a browser; the current year is unaffected"
-      },
-      {
-        "level": "warn",
-        "source": "nsdl_fpi",
-        "msg": "2025: postback refused (ConnectionError) \u2014 historical backfill needs a browser; the current year is unaffected"
-      },
-      {
-        "level": "note",
-        "source": "nsdl_fpi",
-        "msg": "column mapping reconciles in 11/11 months"
-      },
-      {
-        "level": "note",
-        "source": "nsdl_fpi",
-        "msg": "11 months on file (units: INR crore); ~19 years still to backfill"
+        "msg": "source failed: FetchError: NSDL unreachable: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       },
       {
         "level": "note",
@@ -459,7 +424,7 @@
       {
         "level": "note",
         "source": "official_rates",
-        "msg": "ECB reference rates: 7154 days, 1999-01-04 to 2026-12-09, 6 currencies"
+        "msg": "ECB reference rates: 7155 days, 1999-01-04 to 2026-12-10, 6 currencies"
       },
       {
         "level": "note",
@@ -469,12 +434,12 @@
       {
         "level": "note",
         "source": "official_rates",
-        "msg": "treasury 10 Yr: 9239 rows, 1990-01-02 to 2026-12-08, last 5.01"
+        "msg": "treasury 10 Yr: 9240 rows, 1990-01-02 to 2026-12-09, last 4.92"
       },
       {
         "level": "note",
         "source": "official_rates",
-        "msg": "treasury 2 Yr: 9239 rows, 1990-01-02 to 2026-12-08, last 4.83"
+        "msg": "treasury 2 Yr: 9240 rows, 1990-01-02 to 2026-12-09, last 4.78"
       }
     ]
   }

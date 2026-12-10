@@ -1,17 +1,21 @@
 # Data manifest
 
-Last run: **2026-12-09T15:17:41+00:00** · 114.2s · 0 errors, 11 warnings
+Last run: **2026-12-10T17:08:25+00:00** · 76.2s · 1 errors, 6 warnings
 
 | source | status | detail |
 |---|---|---|
-| `rbi_forward_book` | ok | n_months=167, parsed=163, last=2026-10, backfill_remaining=0, seconds=8.1 |
-| `rbi_wss` | ok | n_weeks=895, last=2026-11-27, backfill_remaining=0, seconds=7.4 |
-| `rbihub` | ok | 4 series, seconds=1.5 |
-| `nsdl_fpi` | ok | n=11, last=2026-11, backfill_remaining=19, seconds=38.7 |
-| `india_misc` | ok | seconds=9.2 |
-| `market` | ok | 27 series, seconds=43.9 |
-| `india_external` | ok | n=3, seconds=1.8 |
-| `official_rates` | ok | n=3, seconds=3.7 |
+| `rbi_forward_book` | ok | n_months=167, parsed=163, last=2026-10, backfill_remaining=0, seconds=7.7 |
+| `rbi_wss` | ok | n_weeks=895, last=2026-11-27, backfill_remaining=0, seconds=4.6 |
+| `rbihub` | ok | 4 series, seconds=0.2 |
+| `nsdl_fpi` | **FAILED** | FetchError: NSDL unreachable: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) |
+| `india_misc` | ok | seconds=6.6 |
+| `market` | ok | 27 series, seconds=42.8 |
+| `india_external` | ok | n=3, seconds=0.4 |
+| `official_rates` | ok | n=3, seconds=3.2 |
+
+## Errors
+
+- **nsdl_fpi** — source failed: FetchError: NSDL unreachable: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
 
 ## Warnings
 
@@ -21,11 +25,6 @@ Last run: **2026-12-09T15:17:41+00:00** · 114.2s · 0 errors, 11 warnings
 - *market* — DGS10 (US 10y CMT, daily) unavailable from FRED: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20) | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)
 - *market* — coverage gaps (8): DGS10, DGS2, DFII10, DFF, DTWEXBGS, BAMLEMCBPIOAS, TRESEGINM052N, RBINBIS — FRED-only series, no mirror exists; retried next run
 - *rbi_forward_book* — 142 months given up on after 3 confirmed-absent probes: 2001-06, 2001-07, 2001-08, 2001-09, 2001-10, 2001-11, 2001-12, 2002-01...
-- *nsdl_fpi* — 2021: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
-- *nsdl_fpi* — 2022: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
-- *nsdl_fpi* — 2023: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
-- *nsdl_fpi* — 2024: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
-- *nsdl_fpi* — 2025: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
 
 ## Coverage gaps
 
@@ -58,9 +57,9 @@ FRED-only series unavailable this run (no mirror exists); retried next run:
 | `fx_THB` | THB per USD | 11442 | 1981-01-02 | 2026-12-04 |
 | `fx_TWD` | TWD per USD | 10536 | 1983-10-03 | 2026-12-04 |
 | `fx_ZAR` | ZAR per USD | 11766 | 1980-01-02 | 2026-12-04 |
-| `brent_daily` | Brent crude, daily | 9142 | 1987-05-20 | 2026-12-01 |
-| `wti_daily` | WTI crude, daily | 9556 | 1986-01-02 | 2026-12-01 |
-| `vix_daily` | VIX close, daily | 9332 | 1990-01-02 | 2026-12-07 |
+| `brent_daily` | Brent crude, daily | 9147 | 1987-05-20 | 2026-12-08 |
+| `wti_daily` | WTI crude, daily | 9561 | 1986-01-02 | 2026-12-08 |
+| `vix_daily` | VIX close, daily | 9334 | 1990-01-02 | 2026-12-09 |
 | `gold_monthly` | Gold USD/oz, monthly | 2327 | 1833-01 | 2026-11 |
 | `us_cpi_monthly` | US CPI, monthly | 1365 | 1913-01-01 | 2026-10-01 |
-| `us_10y_monthly` | US 10y yield, monthly | 884 | 1953-04-06 | 2026-11-06 |
+| `us_10y_monthly` | US 10y yield, monthly | 884 | 1953-04-01 | 2026-11-01 |
