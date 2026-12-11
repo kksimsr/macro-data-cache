@@ -1,7 +1,7 @@
 {
-  "run_started_utc": "2026-12-10T17:07:08+00:00",
-  "run_finished_utc": "2026-12-10T17:08:25+00:00",
-  "duration_s": 76.2,
+  "run_started_utc": "2026-12-11T18:31:43+00:00",
+  "run_finished_utc": "2026-12-11T18:33:10+00:00",
+  "duration_s": 87.9,
   "sources": {
     "rbi_forward_book": {
       "status": "ok",
@@ -12,17 +12,17 @@
       "parsed": 163,
       "backfill_remaining": 0,
       "last": "2026-10",
-      "seconds": 7.7
+      "seconds": 10.0
     },
     "rbi_wss": {
       "status": "ok",
       "files": [
         "data/rbi/fx_reserves_weekly.csv"
       ],
-      "n_weeks": 895,
-      "last": "2026-11-27",
+      "n_weeks": 896,
+      "last": "2026-12-04",
       "backfill_remaining": 0,
-      "seconds": 4.6
+      "seconds": 8.2
     },
     "rbihub": {
       "status": "ok",
@@ -57,16 +57,21 @@
       "seconds": 0.2
     },
     "nsdl_fpi": {
-      "status": "failed",
-      "error": "FetchError: NSDL unreachable: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "seconds": 10.7
+      "status": "ok",
+      "files": [
+        "data/india/fpi_flows_monthly.csv"
+      ],
+      "n": 11,
+      "last": "2026-11",
+      "backfill_remaining": 19,
+      "seconds": 14.5
     },
     "india_misc": {
       "status": "ok",
       "files": [
         "data/india/usdinr_option_iv_log.csv"
       ],
-      "seconds": 6.6
+      "seconds": 6.7
     },
     "market": {
       "status": "ok",
@@ -240,9 +245,9 @@
         },
         "vix_daily": {
           "label": "VIX close, daily",
-          "n": 9334,
+          "n": 9335,
           "first": "1990-01-02",
-          "last": "2026-12-09"
+          "last": "2026-12-10"
         },
         "gold_monthly": {
           "label": "Gold USD/oz, monthly",
@@ -273,7 +278,7 @@
         "TRESEGINM052N",
         "RBINBIS"
       ],
-      "seconds": 42.8
+      "seconds": 42.7
     },
     "india_external": {
       "status": "ok",
@@ -298,7 +303,7 @@
         "data/india/fpi_monthly_rbi.csv"
       ],
       "n": 3,
-      "seconds": 0.4
+      "seconds": 0.2
     },
     "official_rates": {
       "status": "ok",
@@ -309,17 +314,17 @@
       ],
       "n": 3,
       "failed": [],
-      "seconds": 3.2
+      "seconds": 5.3
     }
   },
   "dq": {
-    "errors": 1,
-    "warnings": 6,
+    "errors": 0,
+    "warnings": 11,
     "entries": [
       {
         "level": "note",
         "source": "india_misc",
-        "msg": "NSE IV: 1784 strike-legs captured, 4 with open interest"
+        "msg": "NSE IV: 1708 strike-legs captured, 5 with open interest"
       },
       {
         "level": "warn",
@@ -344,7 +349,7 @@
       {
         "level": "note",
         "source": "market",
-        "msg": "FRED circuit breaker open after 119 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
+        "msg": "FRED circuit breaker open after 120 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
       },
       {
         "level": "warn",
@@ -374,7 +379,7 @@
       {
         "level": "note",
         "source": "rbi_wss_reserves",
-        "msg": "895 weeks (units US$ mn, dated by as-on not publication); 0 new; ~0 to backfill"
+        "msg": "896 weeks (units US$ mn, dated by as-on not publication); 1 new; ~0 to backfill"
       },
       {
         "level": "note",
@@ -397,9 +402,39 @@
         "msg": "external-commercial-borrowings: 83 rows, last Sep"
       },
       {
-        "level": "error",
+        "level": "warn",
         "source": "nsdl_fpi",
-        "msg": "source failed: FetchError: NSDL unreachable: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "msg": "2021: postback refused (ConnectionError) \u2014 historical backfill needs a browser; the current year is unaffected"
+      },
+      {
+        "level": "warn",
+        "source": "nsdl_fpi",
+        "msg": "2022: postback refused (ConnectionError) \u2014 historical backfill needs a browser; the current year is unaffected"
+      },
+      {
+        "level": "warn",
+        "source": "nsdl_fpi",
+        "msg": "2023: postback refused (ConnectionError) \u2014 historical backfill needs a browser; the current year is unaffected"
+      },
+      {
+        "level": "warn",
+        "source": "nsdl_fpi",
+        "msg": "2024: postback refused (ConnectionError) \u2014 historical backfill needs a browser; the current year is unaffected"
+      },
+      {
+        "level": "warn",
+        "source": "nsdl_fpi",
+        "msg": "2025: postback refused (ConnectionError) \u2014 historical backfill needs a browser; the current year is unaffected"
+      },
+      {
+        "level": "note",
+        "source": "nsdl_fpi",
+        "msg": "column mapping reconciles in 11/11 months"
+      },
+      {
+        "level": "note",
+        "source": "nsdl_fpi",
+        "msg": "11 months on file (units: INR crore); ~19 years still to backfill"
       },
       {
         "level": "note",
@@ -424,7 +459,7 @@
       {
         "level": "note",
         "source": "official_rates",
-        "msg": "ECB reference rates: 7155 days, 1999-01-04 to 2026-12-10, 6 currencies"
+        "msg": "ECB reference rates: 7156 days, 1999-01-04 to 2026-12-11, 6 currencies"
       },
       {
         "level": "note",
@@ -434,12 +469,12 @@
       {
         "level": "note",
         "source": "official_rates",
-        "msg": "treasury 10 Yr: 9240 rows, 1990-01-02 to 2026-12-09, last 4.92"
+        "msg": "treasury 10 Yr: 9241 rows, 1990-01-02 to 2026-12-10, last 4.93"
       },
       {
         "level": "note",
         "source": "official_rates",
-        "msg": "treasury 2 Yr: 9240 rows, 1990-01-02 to 2026-12-09, last 4.78"
+        "msg": "treasury 2 Yr: 9241 rows, 1990-01-02 to 2026-12-10, last 4.78"
       }
     ]
   }
