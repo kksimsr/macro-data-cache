@@ -1,7 +1,7 @@
 {
-  "run_started_utc": "2026-12-11T18:31:43+00:00",
-  "run_finished_utc": "2026-12-11T18:33:10+00:00",
-  "duration_s": 87.9,
+  "run_started_utc": "2026-12-12T17:10:18+00:00",
+  "run_finished_utc": "2026-12-12T17:11:43+00:00",
+  "duration_s": 85.3,
   "sources": {
     "rbi_forward_book": {
       "status": "ok",
@@ -12,7 +12,7 @@
       "parsed": 163,
       "backfill_remaining": 0,
       "last": "2026-10",
-      "seconds": 10.0
+      "seconds": 8.7
     },
     "rbi_wss": {
       "status": "ok",
@@ -22,7 +22,7 @@
       "n_weeks": 896,
       "last": "2026-12-04",
       "backfill_remaining": 0,
-      "seconds": 8.2
+      "seconds": 9.2
     },
     "rbihub": {
       "status": "ok",
@@ -64,14 +64,14 @@
       "n": 11,
       "last": "2026-11",
       "backfill_remaining": 19,
-      "seconds": 14.5
+      "seconds": 14.8
     },
     "india_misc": {
       "status": "ok",
       "files": [
         "data/india/usdinr_option_iv_log.csv"
       ],
-      "seconds": 6.7
+      "seconds": 6.8
     },
     "market": {
       "status": "ok",
@@ -245,9 +245,9 @@
         },
         "vix_daily": {
           "label": "VIX close, daily",
-          "n": 9335,
+          "n": 9336,
           "first": "1990-01-02",
-          "last": "2026-12-10"
+          "last": "2026-12-11"
         },
         "gold_monthly": {
           "label": "Gold USD/oz, monthly",
@@ -278,7 +278,7 @@
         "TRESEGINM052N",
         "RBINBIS"
       ],
-      "seconds": 42.7
+      "seconds": 42.6
     },
     "india_external": {
       "status": "ok",
@@ -314,7 +314,7 @@
       ],
       "n": 3,
       "failed": [],
-      "seconds": 5.3
+      "seconds": 2.9
     }
   },
   "dq": {
@@ -349,7 +349,7 @@
       {
         "level": "note",
         "source": "market",
-        "msg": "FRED circuit breaker open after 120 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
+        "msg": "FRED circuit breaker open after 121 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
       },
       {
         "level": "warn",
@@ -379,7 +379,7 @@
       {
         "level": "note",
         "source": "rbi_wss_reserves",
-        "msg": "896 weeks (units US$ mn, dated by as-on not publication); 1 new; ~0 to backfill"
+        "msg": "896 weeks (units US$ mn, dated by as-on not publication); 0 new; ~0 to backfill"
       },
       {
         "level": "note",
@@ -469,12 +469,12 @@
       {
         "level": "note",
         "source": "official_rates",
-        "msg": "treasury 10 Yr: 9241 rows, 1990-01-02 to 2026-12-10, last 4.93"
+        "msg": "treasury 10 Yr: 9242 rows, 1990-01-02 to 2026-12-11, last 4.88"
       },
       {
         "level": "note",
         "source": "official_rates",
-        "msg": "treasury 2 Yr: 9241 rows, 1990-01-02 to 2026-12-10, last 4.78"
+        "msg": "treasury 2 Yr: 9242 rows, 1990-01-02 to 2026-12-11, last 4.74"
       }
     ]
   }

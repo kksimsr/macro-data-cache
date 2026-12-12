@@ -1,17 +1,17 @@
 # Data manifest
 
-Last run: **2026-12-11T18:33:10+00:00** · 87.9s · 0 errors, 11 warnings
+Last run: **2026-12-12T17:11:43+00:00** · 85.3s · 0 errors, 11 warnings
 
 | source | status | detail |
 |---|---|---|
-| `rbi_forward_book` | ok | n_months=167, parsed=163, last=2026-10, backfill_remaining=0, seconds=10.0 |
-| `rbi_wss` | ok | n_weeks=896, last=2026-12-04, backfill_remaining=0, seconds=8.2 |
+| `rbi_forward_book` | ok | n_months=167, parsed=163, last=2026-10, backfill_remaining=0, seconds=8.7 |
+| `rbi_wss` | ok | n_weeks=896, last=2026-12-04, backfill_remaining=0, seconds=9.2 |
 | `rbihub` | ok | 4 series, seconds=0.2 |
-| `nsdl_fpi` | ok | n=11, last=2026-11, backfill_remaining=19, seconds=14.5 |
-| `india_misc` | ok | seconds=6.7 |
-| `market` | ok | 27 series, seconds=42.7 |
+| `nsdl_fpi` | ok | n=11, last=2026-11, backfill_remaining=19, seconds=14.8 |
+| `india_misc` | ok | seconds=6.8 |
+| `market` | ok | 27 series, seconds=42.6 |
 | `india_external` | ok | n=3, seconds=0.2 |
-| `official_rates` | ok | n=3, seconds=5.3 |
+| `official_rates` | ok | n=3, seconds=2.9 |
 
 ## Warnings
 
@@ -60,7 +60,7 @@ FRED-only series unavailable this run (no mirror exists); retried next run:
 | `fx_ZAR` | ZAR per USD | 11766 | 1980-01-02 | 2026-12-04 |
 | `brent_daily` | Brent crude, daily | 9147 | 1987-05-20 | 2026-12-08 |
 | `wti_daily` | WTI crude, daily | 9561 | 1986-01-02 | 2026-12-08 |
-| `vix_daily` | VIX close, daily | 9335 | 1990-01-02 | 2026-12-10 |
+| `vix_daily` | VIX close, daily | 9336 | 1990-01-02 | 2026-12-11 |
 | `gold_monthly` | Gold USD/oz, monthly | 2327 | 1833-01 | 2026-11 |
 | `us_cpi_monthly` | US CPI, monthly | 1365 | 1913-01-01 | 2026-10-01 |
 | `us_10y_monthly` | US 10y yield, monthly | 884 | 1953-04-01 | 2026-11-01 |
