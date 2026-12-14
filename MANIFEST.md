@@ -1,16 +1,16 @@
 # Data manifest
 
-Last run: **2026-12-13T16:27:42+00:00** · 81.0s · 0 errors, 11 warnings
+Last run: **2026-12-14T17:53:21+00:00** · 131.7s · 0 errors, 11 warnings
 
 | source | status | detail |
 |---|---|---|
-| `rbi_forward_book` | ok | n_months=167, parsed=163, last=2026-10, backfill_remaining=0, seconds=8.5 |
-| `rbi_wss` | ok | n_weeks=896, last=2026-12-04, backfill_remaining=0, seconds=5.3 |
-| `rbihub` | ok | 4 series, seconds=0.2 |
-| `nsdl_fpi` | ok | n=11, last=2026-11, backfill_remaining=19, seconds=14.4 |
-| `india_misc` | ok | seconds=6.9 |
-| `market` | ok | 27 series, seconds=42.4 |
-| `india_external` | ok | n=3, seconds=0.2 |
+| `rbi_forward_book` | ok | n_months=167, parsed=163, last=2026-10, backfill_remaining=0, seconds=8.2 |
+| `rbi_wss` | ok | n_weeks=896, last=2026-12-04, backfill_remaining=0, seconds=4.4 |
+| `rbihub` | ok | 4 series, seconds=0.4 |
+| `nsdl_fpi` | ok | n=11, last=2026-11, backfill_remaining=19, seconds=62.8 |
+| `india_misc` | ok | seconds=9.1 |
+| `market` | ok | 27 series, seconds=42.5 |
+| `india_external` | ok | n=3, seconds=1.1 |
 | `official_rates` | ok | n=3, seconds=3.2 |
 
 ## Warnings
@@ -23,9 +23,9 @@ Last run: **2026-12-13T16:27:42+00:00** · 81.0s · 0 errors, 11 warnings
 - *rbi_forward_book* — 142 months given up on after 3 confirmed-absent probes: 2001-06, 2001-07, 2001-08, 2001-09, 2001-10, 2001-11, 2001-12, 2002-01...
 - *nsdl_fpi* — 2021: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
 - *nsdl_fpi* — 2022: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
-- *nsdl_fpi* — 2023: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
-- *nsdl_fpi* — 2024: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
-- *nsdl_fpi* — 2025: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
+- *nsdl_fpi* — 2023: postback refused (ReadTimeout) — historical backfill needs a browser; the current year is unaffected
+- *nsdl_fpi* — 2024: skipped, out of time budget
+- *nsdl_fpi* — 2025: skipped, out of time budget
 
 ## Coverage gaps
 
