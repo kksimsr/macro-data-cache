@@ -1,2 +1,2 @@
 consecutive_failures,note
-124,0 = healthy; >=2 opens the circuit breaker
+125,0 = healthy; >=2 opens the circuit breaker
