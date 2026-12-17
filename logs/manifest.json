@@ -1,7 +1,7 @@
 {
-  "run_started_utc": "2026-12-16T13:39:31+00:00",
-  "run_finished_utc": "2026-12-16T13:42:36+00:00",
-  "duration_s": 185.6,
+  "run_started_utc": "2026-12-17T08:43:48+00:00",
+  "run_finished_utc": "2026-12-17T08:45:12+00:00",
+  "duration_s": 84.7,
   "sources": {
     "rbi_forward_book": {
       "status": "ok",
@@ -12,7 +12,7 @@
       "parsed": 163,
       "backfill_remaining": 0,
       "last": "2026-10",
-      "seconds": 8.0
+      "seconds": 8.8
     },
     "rbi_wss": {
       "status": "ok",
@@ -22,7 +22,7 @@
       "n_weeks": 896,
       "last": "2026-12-04",
       "backfill_remaining": 0,
-      "seconds": 5.5
+      "seconds": 5.4
     },
     "rbihub": {
       "status": "ok",
@@ -54,7 +54,7 @@
           "last": "Sep"
         }
       },
-      "seconds": 0.5
+      "seconds": 0.1
     },
     "nsdl_fpi": {
       "status": "ok",
@@ -64,13 +64,11 @@
       "n": 11,
       "last": "2026-11",
       "backfill_remaining": 19,
-      "seconds": 115.6
+      "seconds": 12.1
     },
     "india_misc": {
-      "status": "ok",
-      "files": [
-        "data/india/usdinr_option_iv_log.csv"
-      ],
+      "status": "failed",
+      "error": "FetchError: india_misc: no sub-feed produced any output",
       "seconds": 7.8
     },
     "market": {
@@ -233,15 +231,15 @@
         },
         "brent_daily": {
           "label": "Brent crude, daily",
-          "n": 9147,
+          "n": 9152,
           "first": "1987-05-20",
-          "last": "2026-12-08"
+          "last": "2026-12-15"
         },
         "wti_daily": {
           "label": "WTI crude, daily",
-          "n": 9561,
+          "n": 9566,
           "first": "1986-01-02",
-          "last": "2026-12-08"
+          "last": "2026-12-15"
         },
         "vix_daily": {
           "label": "VIX close, daily",
@@ -278,7 +276,7 @@
         "TRESEGINM052N",
         "RBINBIS"
       ],
-      "seconds": 42.6
+      "seconds": 41.8
     },
     "india_external": {
       "status": "ok",
@@ -303,7 +301,7 @@
         "data/india/fpi_monthly_rbi.csv"
       ],
       "n": 3,
-      "seconds": 0.4
+      "seconds": 0.8
     },
     "official_rates": {
       "status": "ok",
@@ -314,22 +312,17 @@
       ],
       "n": 3,
       "failed": [],
-      "seconds": 5.2
+      "seconds": 7.8
     }
   },
   "dq": {
-    "errors": 0,
+    "errors": 1,
     "warnings": 11,
     "entries": [
       {
-        "level": "note",
-        "source": "india_misc",
-        "msg": "NSE IV: 1718 strike-legs captured, 6 with open interest"
-      },
-      {
         "level": "warn",
         "source": "india_misc",
-        "msg": "very few strikes carry open interest \u2014 post-Apr-2024 liquidity is thin; treat IV-derived factors with suspicion"
+        "msg": "NSE option chain unavailable this run (HTTP 403 for https://www.nseindia.com/api/option-chain-currency?symbol=USDINR) \u2014 IV history is append-only, a missed day is a permanent gap"
       },
       {
         "level": "warn",
@@ -342,6 +335,11 @@
         "msg": "WPI 2011-12 base (needed for the pre-Apr-2023 splice) not found in the last 5 months \u2014 series may be discontinued"
       },
       {
+        "level": "error",
+        "source": "india_misc",
+        "msg": "source failed: FetchError: india_misc: no sub-feed produced any output"
+      },
+      {
         "level": "note",
         "source": "market",
         "msg": "FX mirror: 21 currencies; INR 13520 obs to 2026-12-11"
@@ -349,7 +347,7 @@
       {
         "level": "note",
         "source": "market",
-        "msg": "FRED circuit breaker open after 125 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
+        "msg": "FRED circuit breaker open after 126 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
       },
       {
         "level": "warn",
@@ -424,7 +422,7 @@
       {
         "level": "warn",
         "source": "nsdl_fpi",
-        "msg": "2025: postback refused (ReadTimeout) \u2014 historical backfill needs a browser; the current year is unaffected"
+        "msg": "2025: postback refused (ConnectionError) \u2014 historical backfill needs a browser; the current year is unaffected"
       },
       {
         "level": "note",
@@ -459,7 +457,7 @@
       {
         "level": "note",
         "source": "official_rates",
-        "msg": "ECB reference rates: 7158 days, 1999-01-04 to 2026-12-15, 6 currencies"
+        "msg": "ECB reference rates: 7159 days, 1999-01-04 to 2026-12-16, 6 currencies"
       },
       {
         "level": "note",
@@ -469,12 +467,12 @@
       {
         "level": "note",
         "source": "official_rates",
-        "msg": "treasury 10 Yr: 9244 rows, 1990-01-02 to 2026-12-15, last 4.84"
+        "msg": "treasury 10 Yr: 9245 rows, 1990-01-02 to 2026-12-16, last 4.9"
       },
       {
         "level": "note",
         "source": "official_rates",
-        "msg": "treasury 2 Yr: 9244 rows, 1990-01-02 to 2026-12-15, last 4.67"
+        "msg": "treasury 2 Yr: 9245 rows, 1990-01-02 to 2026-12-16, last 4.71"
       }
     ]
   }

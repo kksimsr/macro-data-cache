@@ -1,21 +1,25 @@
 # Data manifest
 
-Last run: **2026-12-16T13:42:36+00:00** · 185.6s · 0 errors, 11 warnings
+Last run: **2026-12-17T08:45:12+00:00** · 84.7s · 1 errors, 11 warnings
 
 | source | status | detail |
 |---|---|---|
-| `rbi_forward_book` | ok | n_months=167, parsed=163, last=2026-10, backfill_remaining=0, seconds=8.0 |
-| `rbi_wss` | ok | n_weeks=896, last=2026-12-04, backfill_remaining=0, seconds=5.5 |
-| `rbihub` | ok | 4 series, seconds=0.5 |
-| `nsdl_fpi` | ok | n=11, last=2026-11, backfill_remaining=19, seconds=115.6 |
-| `india_misc` | ok | seconds=7.8 |
-| `market` | ok | 27 series, seconds=42.6 |
-| `india_external` | ok | n=3, seconds=0.4 |
-| `official_rates` | ok | n=3, seconds=5.2 |
+| `rbi_forward_book` | ok | n_months=167, parsed=163, last=2026-10, backfill_remaining=0, seconds=8.8 |
+| `rbi_wss` | ok | n_weeks=896, last=2026-12-04, backfill_remaining=0, seconds=5.4 |
+| `rbihub` | ok | 4 series, seconds=0.1 |
+| `nsdl_fpi` | ok | n=11, last=2026-11, backfill_remaining=19, seconds=12.1 |
+| `india_misc` | **FAILED** | FetchError: india_misc: no sub-feed produced any output |
+| `market` | ok | 27 series, seconds=41.8 |
+| `india_external` | ok | n=3, seconds=0.8 |
+| `official_rates` | ok | n=3, seconds=7.8 |
+
+## Errors
+
+- **india_misc** — source failed: FetchError: india_misc: no sub-feed produced any output
 
 ## Warnings
 
-- *india_misc* — very few strikes carry open interest — post-Apr-2024 liquidity is thin; treat IV-derived factors with suspicion
+- *india_misc* — NSE option chain unavailable this run (HTTP 403 for https://www.nseindia.com/api/option-chain-currency?symbol=USDINR) — IV history is append-only, a missed day is a permanent gap
 - *india_misc* — WPI 2022-23 base file not found for any recent month (site is known to be flaky — retry next run)
 - *india_misc* — WPI 2011-12 base (needed for the pre-Apr-2023 splice) not found in the last 5 months — series may be discontinued
 - *market* — DGS10 (US 10y CMT, daily) unavailable from FRED: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20) | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)
@@ -25,7 +29,7 @@ Last run: **2026-12-16T13:42:36+00:00** · 185.6s · 0 errors, 11 warnings
 - *nsdl_fpi* — 2022: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
 - *nsdl_fpi* — 2023: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
 - *nsdl_fpi* — 2024: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
-- *nsdl_fpi* — 2025: postback refused (ReadTimeout) — historical backfill needs a browser; the current year is unaffected
+- *nsdl_fpi* — 2025: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
 
 ## Coverage gaps
 
@@ -58,8 +62,8 @@ FRED-only series unavailable this run (no mirror exists); retried next run:
 | `fx_THB` | THB per USD | 11447 | 1981-01-02 | 2026-12-11 |
 | `fx_TWD` | TWD per USD | 10541 | 1983-10-03 | 2026-12-11 |
 | `fx_ZAR` | ZAR per USD | 11771 | 1980-01-02 | 2026-12-11 |
-| `brent_daily` | Brent crude, daily | 9147 | 1987-05-20 | 2026-12-08 |
-| `wti_daily` | WTI crude, daily | 9561 | 1986-01-02 | 2026-12-08 |
+| `brent_daily` | Brent crude, daily | 9152 | 1987-05-20 | 2026-12-15 |
+| `wti_daily` | WTI crude, daily | 9566 | 1986-01-02 | 2026-12-15 |
 | `vix_daily` | VIX close, daily | 9338 | 1990-01-02 | 2026-12-15 |
 | `gold_monthly` | Gold USD/oz, monthly | 2327 | 1833-01 | 2026-11 |
 | `us_cpi_monthly` | US CPI, monthly | 1366 | 1913-01-01 | 2026-11-01 |
