@@ -1,7 +1,7 @@
 {
-  "run_started_utc": "2026-12-18T08:38:10+00:00",
-  "run_finished_utc": "2026-12-18T08:39:36+00:00",
-  "duration_s": 86.6,
+  "run_started_utc": "2026-12-19T08:20:09+00:00",
+  "run_finished_utc": "2026-12-19T08:23:10+00:00",
+  "duration_s": 181.5,
   "sources": {
     "rbi_forward_book": {
       "status": "ok",
@@ -12,17 +12,17 @@
       "parsed": 163,
       "backfill_remaining": 0,
       "last": "2026-10",
-      "seconds": 9.8
+      "seconds": 7.6
     },
     "rbi_wss": {
       "status": "ok",
       "files": [
         "data/rbi/fx_reserves_weekly.csv"
       ],
-      "n_weeks": 896,
-      "last": "2026-12-04",
+      "n_weeks": 897,
+      "last": "2026-12-11",
       "backfill_remaining": 0,
-      "seconds": 7.3
+      "seconds": 5.6
     },
     "rbihub": {
       "status": "ok",
@@ -54,7 +54,7 @@
           "last": "Sep"
         }
       },
-      "seconds": 0.2
+      "seconds": 0.5
     },
     "nsdl_fpi": {
       "status": "ok",
@@ -64,14 +64,14 @@
       "n": 11,
       "last": "2026-11",
       "backfill_remaining": 19,
-      "seconds": 15.9
+      "seconds": 108.1
     },
     "india_misc": {
       "status": "ok",
       "files": [
         "data/india/usdinr_option_iv_log.csv"
       ],
-      "seconds": 6.7
+      "seconds": 8.2
     },
     "market": {
       "status": "ok",
@@ -245,9 +245,9 @@
         },
         "vix_daily": {
           "label": "VIX close, daily",
-          "n": 9339,
+          "n": 9340,
           "first": "1990-01-02",
-          "last": "2026-12-16"
+          "last": "2026-12-17"
         },
         "gold_monthly": {
           "label": "Gold USD/oz, monthly",
@@ -278,7 +278,7 @@
         "TRESEGINM052N",
         "RBINBIS"
       ],
-      "seconds": 42.4
+      "seconds": 44.1
     },
     "india_external": {
       "status": "ok",
@@ -303,7 +303,7 @@
         "data/india/fpi_monthly_rbi.csv"
       ],
       "n": 3,
-      "seconds": 0.2
+      "seconds": 0.8
     },
     "official_rates": {
       "status": "ok",
@@ -314,7 +314,7 @@
       ],
       "n": 3,
       "failed": [],
-      "seconds": 4.2
+      "seconds": 6.4
     }
   },
   "dq": {
@@ -324,7 +324,7 @@
       {
         "level": "note",
         "source": "india_misc",
-        "msg": "NSE IV: 8 strike-legs captured, 5 with open interest"
+        "msg": "NSE IV: 1628 strike-legs captured, 6 with open interest"
       },
       {
         "level": "warn",
@@ -349,7 +349,7 @@
       {
         "level": "note",
         "source": "market",
-        "msg": "FRED circuit breaker open after 127 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
+        "msg": "FRED circuit breaker open after 128 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
       },
       {
         "level": "warn",
@@ -379,7 +379,7 @@
       {
         "level": "note",
         "source": "rbi_wss_reserves",
-        "msg": "896 weeks (units US$ mn, dated by as-on not publication); 0 new; ~0 to backfill"
+        "msg": "897 weeks (units US$ mn, dated by as-on not publication); 1 new; ~0 to backfill"
       },
       {
         "level": "note",
@@ -424,7 +424,7 @@
       {
         "level": "warn",
         "source": "nsdl_fpi",
-        "msg": "2025: postback refused (ConnectionError) \u2014 historical backfill needs a browser; the current year is unaffected"
+        "msg": "2025: postback refused (ReadTimeout) \u2014 historical backfill needs a browser; the current year is unaffected"
       },
       {
         "level": "note",
@@ -459,7 +459,7 @@
       {
         "level": "note",
         "source": "official_rates",
-        "msg": "ECB reference rates: 7160 days, 1999-01-04 to 2026-12-17, 6 currencies"
+        "msg": "ECB reference rates: 7161 days, 1999-01-04 to 2026-12-18, 6 currencies"
       },
       {
         "level": "note",
@@ -469,12 +469,12 @@
       {
         "level": "note",
         "source": "official_rates",
-        "msg": "treasury 10 Yr: 9246 rows, 1990-01-02 to 2026-12-17, last 4.99"
+        "msg": "treasury 10 Yr: 9247 rows, 1990-01-02 to 2026-12-18, last 4.98"
       },
       {
         "level": "note",
         "source": "official_rates",
-        "msg": "treasury 2 Yr: 9246 rows, 1990-01-02 to 2026-12-17, last 4.81"
+        "msg": "treasury 2 Yr: 9247 rows, 1990-01-02 to 2026-12-18, last 4.81"
       }
     ]
   }
