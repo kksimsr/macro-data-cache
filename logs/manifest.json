@@ -1,7 +1,7 @@
 {
-  "run_started_utc": "2026-12-19T08:20:09+00:00",
-  "run_finished_utc": "2026-12-19T08:23:10+00:00",
-  "duration_s": 181.5,
+  "run_started_utc": "2026-12-20T08:36:02+00:00",
+  "run_finished_utc": "2026-12-20T08:37:24+00:00",
+  "duration_s": 82.5,
   "sources": {
     "rbi_forward_book": {
       "status": "ok",
@@ -12,17 +12,12 @@
       "parsed": 163,
       "backfill_remaining": 0,
       "last": "2026-10",
-      "seconds": 7.6
+      "seconds": 6.9
     },
     "rbi_wss": {
-      "status": "ok",
-      "files": [
-        "data/rbi/fx_reserves_weekly.csv"
-      ],
-      "n_weeks": 897,
-      "last": "2026-12-11",
-      "backfill_remaining": 0,
-      "seconds": 5.6
+      "status": "failed",
+      "error": "FetchError: WSS index unreachable: HTTP 418 for https://www.rbi.org.in/Scripts/WSSViewDetail.aspx?TYPE=Section&PARAM1=2",
+      "seconds": 8.4
     },
     "rbihub": {
       "status": "ok",
@@ -54,7 +49,7 @@
           "last": "Sep"
         }
       },
-      "seconds": 0.5
+      "seconds": 0.2
     },
     "nsdl_fpi": {
       "status": "ok",
@@ -64,14 +59,14 @@
       "n": 11,
       "last": "2026-11",
       "backfill_remaining": 19,
-      "seconds": 108.1
+      "seconds": 14.0
     },
     "india_misc": {
       "status": "ok",
       "files": [
         "data/india/usdinr_option_iv_log.csv"
       ],
-      "seconds": 8.2
+      "seconds": 7.0
     },
     "market": {
       "status": "ok",
@@ -245,9 +240,9 @@
         },
         "vix_daily": {
           "label": "VIX close, daily",
-          "n": 9340,
+          "n": 9341,
           "first": "1990-01-02",
-          "last": "2026-12-17"
+          "last": "2026-12-18"
         },
         "gold_monthly": {
           "label": "Gold USD/oz, monthly",
@@ -278,7 +273,7 @@
         "TRESEGINM052N",
         "RBINBIS"
       ],
-      "seconds": 44.1
+      "seconds": 42.5
     },
     "india_external": {
       "status": "ok",
@@ -303,7 +298,7 @@
         "data/india/fpi_monthly_rbi.csv"
       ],
       "n": 3,
-      "seconds": 0.8
+      "seconds": 0.2
     },
     "official_rates": {
       "status": "ok",
@@ -314,12 +309,12 @@
       ],
       "n": 3,
       "failed": [],
-      "seconds": 6.4
+      "seconds": 3.3
     }
   },
   "dq": {
-    "errors": 0,
-    "warnings": 11,
+    "errors": 1,
+    "warnings": 12,
     "entries": [
       {
         "level": "note",
@@ -349,7 +344,7 @@
       {
         "level": "note",
         "source": "market",
-        "msg": "FRED circuit breaker open after 128 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
+        "msg": "FRED circuit breaker open after 129 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
       },
       {
         "level": "warn",
@@ -369,17 +364,22 @@
       {
         "level": "warn",
         "source": "rbi_forward_book",
+        "msg": "4 months unreachable this run (transport, not missing) \u2014 not counted against the retry cap"
+      },
+      {
+        "level": "warn",
+        "source": "rbi_forward_book",
         "msg": "142 months given up on after 3 confirmed-absent probes: 2001-06, 2001-07, 2001-08, 2001-09, 2001-10, 2001-11, 2001-12, 2002-01..."
       },
       {
         "level": "note",
         "source": "rbi_forward_book",
-        "msg": "167 months on file, 2 fetched, 4 missed, 163 parsed, ~0 left to backfill"
+        "msg": "167 months on file, 0 fetched, 6 missed, 163 parsed, ~0 left to backfill"
       },
       {
-        "level": "note",
-        "source": "rbi_wss_reserves",
-        "msg": "897 weeks (units US$ mn, dated by as-on not publication); 1 new; ~0 to backfill"
+        "level": "error",
+        "source": "rbi_wss",
+        "msg": "source failed: FetchError: WSS index unreachable: HTTP 418 for https://www.rbi.org.in/Scripts/WSSViewDetail.aspx?TYPE=Section&PARAM1=2"
       },
       {
         "level": "note",
@@ -424,7 +424,7 @@
       {
         "level": "warn",
         "source": "nsdl_fpi",
-        "msg": "2025: postback refused (ReadTimeout) \u2014 historical backfill needs a browser; the current year is unaffected"
+        "msg": "2025: postback refused (ConnectionError) \u2014 historical backfill needs a browser; the current year is unaffected"
       },
       {
         "level": "note",
