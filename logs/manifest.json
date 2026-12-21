@@ -1,7 +1,7 @@
 {
-  "run_started_utc": "2026-12-20T08:36:02+00:00",
-  "run_finished_utc": "2026-12-20T08:37:24+00:00",
-  "duration_s": 82.5,
+  "run_started_utc": "2026-12-21T09:24:58+00:00",
+  "run_finished_utc": "2026-12-21T09:26:35+00:00",
+  "duration_s": 96.9,
   "sources": {
     "rbi_forward_book": {
       "status": "ok",
@@ -12,12 +12,17 @@
       "parsed": 163,
       "backfill_remaining": 0,
       "last": "2026-10",
-      "seconds": 6.9
+      "seconds": 8.0
     },
     "rbi_wss": {
-      "status": "failed",
-      "error": "FetchError: WSS index unreachable: HTTP 418 for https://www.rbi.org.in/Scripts/WSSViewDetail.aspx?TYPE=Section&PARAM1=2",
-      "seconds": 8.4
+      "status": "ok",
+      "files": [
+        "data/rbi/fx_reserves_weekly.csv"
+      ],
+      "n_weeks": 897,
+      "last": "2026-12-11",
+      "backfill_remaining": 0,
+      "seconds": 10.3
     },
     "rbihub": {
       "status": "ok",
@@ -49,7 +54,7 @@
           "last": "Sep"
         }
       },
-      "seconds": 0.2
+      "seconds": 0.3
     },
     "nsdl_fpi": {
       "status": "ok",
@@ -59,14 +64,14 @@
       "n": 11,
       "last": "2026-11",
       "backfill_remaining": 19,
-      "seconds": 14.0
+      "seconds": 23.6
     },
     "india_misc": {
       "status": "ok",
       "files": [
         "data/india/usdinr_option_iv_log.csv"
       ],
-      "seconds": 7.0
+      "seconds": 8.8
     },
     "market": {
       "status": "ok",
@@ -273,7 +278,7 @@
         "TRESEGINM052N",
         "RBINBIS"
       ],
-      "seconds": 42.5
+      "seconds": 42.4
     },
     "india_external": {
       "status": "ok",
@@ -298,7 +303,7 @@
         "data/india/fpi_monthly_rbi.csv"
       ],
       "n": 3,
-      "seconds": 0.2
+      "seconds": 1.0
     },
     "official_rates": {
       "status": "ok",
@@ -309,17 +314,17 @@
       ],
       "n": 3,
       "failed": [],
-      "seconds": 3.3
+      "seconds": 2.6
     }
   },
   "dq": {
-    "errors": 1,
-    "warnings": 12,
+    "errors": 0,
+    "warnings": 11,
     "entries": [
       {
         "level": "note",
         "source": "india_misc",
-        "msg": "NSE IV: 1628 strike-legs captured, 6 with open interest"
+        "msg": "NSE IV: 6 strike-legs captured, 5 with open interest"
       },
       {
         "level": "warn",
@@ -344,7 +349,7 @@
       {
         "level": "note",
         "source": "market",
-        "msg": "FRED circuit breaker open after 129 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
+        "msg": "FRED circuit breaker open after 130 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
       },
       {
         "level": "warn",
@@ -364,22 +369,17 @@
       {
         "level": "warn",
         "source": "rbi_forward_book",
-        "msg": "4 months unreachable this run (transport, not missing) \u2014 not counted against the retry cap"
-      },
-      {
-        "level": "warn",
-        "source": "rbi_forward_book",
         "msg": "142 months given up on after 3 confirmed-absent probes: 2001-06, 2001-07, 2001-08, 2001-09, 2001-10, 2001-11, 2001-12, 2002-01..."
       },
       {
         "level": "note",
         "source": "rbi_forward_book",
-        "msg": "167 months on file, 0 fetched, 6 missed, 163 parsed, ~0 left to backfill"
+        "msg": "167 months on file, 2 fetched, 4 missed, 163 parsed, ~0 left to backfill"
       },
       {
-        "level": "error",
-        "source": "rbi_wss",
-        "msg": "source failed: FetchError: WSS index unreachable: HTTP 418 for https://www.rbi.org.in/Scripts/WSSViewDetail.aspx?TYPE=Section&PARAM1=2"
+        "level": "note",
+        "source": "rbi_wss_reserves",
+        "msg": "897 weeks (units US$ mn, dated by as-on not publication); 0 new; ~0 to backfill"
       },
       {
         "level": "note",

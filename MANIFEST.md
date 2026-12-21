@@ -1,21 +1,17 @@
 # Data manifest
 
-Last run: **2026-12-20T08:37:24+00:00** · 82.5s · 1 errors, 12 warnings
+Last run: **2026-12-21T09:26:35+00:00** · 96.9s · 0 errors, 11 warnings
 
 | source | status | detail |
 |---|---|---|
-| `rbi_forward_book` | ok | n_months=167, parsed=163, last=2026-10, backfill_remaining=0, seconds=6.9 |
-| `rbi_wss` | **FAILED** | FetchError: WSS index unreachable: HTTP 418 for https://www.rbi.org.in/Scripts/WSSViewDetail.aspx?TYPE=Section&PARAM1=2 |
-| `rbihub` | ok | 4 series, seconds=0.2 |
-| `nsdl_fpi` | ok | n=11, last=2026-11, backfill_remaining=19, seconds=14.0 |
-| `india_misc` | ok | seconds=7.0 |
-| `market` | ok | 27 series, seconds=42.5 |
-| `india_external` | ok | n=3, seconds=0.2 |
-| `official_rates` | ok | n=3, seconds=3.3 |
-
-## Errors
-
-- **rbi_wss** — source failed: FetchError: WSS index unreachable: HTTP 418 for https://www.rbi.org.in/Scripts/WSSViewDetail.aspx?TYPE=Section&PARAM1=2
+| `rbi_forward_book` | ok | n_months=167, parsed=163, last=2026-10, backfill_remaining=0, seconds=8.0 |
+| `rbi_wss` | ok | n_weeks=897, last=2026-12-11, backfill_remaining=0, seconds=10.3 |
+| `rbihub` | ok | 4 series, seconds=0.3 |
+| `nsdl_fpi` | ok | n=11, last=2026-11, backfill_remaining=19, seconds=23.6 |
+| `india_misc` | ok | seconds=8.8 |
+| `market` | ok | 27 series, seconds=42.4 |
+| `india_external` | ok | n=3, seconds=1.0 |
+| `official_rates` | ok | n=3, seconds=2.6 |
 
 ## Warnings
 
@@ -24,7 +20,6 @@ Last run: **2026-12-20T08:37:24+00:00** · 82.5s · 1 errors, 12 warnings
 - *india_misc* — WPI 2011-12 base (needed for the pre-Apr-2023 splice) not found in the last 5 months — series may be discontinued
 - *market* — DGS10 (US 10y CMT, daily) unavailable from FRED: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20) | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)
 - *market* — coverage gaps (8): DGS10, DGS2, DFII10, DFF, DTWEXBGS, BAMLEMCBPIOAS, TRESEGINM052N, RBINBIS — FRED-only series, no mirror exists; retried next run
-- *rbi_forward_book* — 4 months unreachable this run (transport, not missing) — not counted against the retry cap
 - *rbi_forward_book* — 142 months given up on after 3 confirmed-absent probes: 2001-06, 2001-07, 2001-08, 2001-09, 2001-10, 2001-11, 2001-12, 2002-01...
 - *nsdl_fpi* — 2021: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
 - *nsdl_fpi* — 2022: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
