@@ -1,31 +1,25 @@
 # Data manifest
 
-Last run: **2026-12-22T09:24:22+00:00** · 119.1s · 2 errors, 12 warnings
+Last run: **2026-12-23T09:01:49+00:00** · 186.4s · 0 errors, 11 warnings
 
 | source | status | detail |
 |---|---|---|
-| `rbi_forward_book` | ok | n_months=167, parsed=163, last=2026-10, backfill_remaining=0, seconds=10.0 |
-| `rbi_wss` | **FAILED** | FetchError: WSS index unreachable: HTTP 418 for https://www.rbi.org.in/Scripts/WSSViewDetail.aspx?TYPE=Section&PARAM1=2 |
-| `rbihub` | ok | 4 series, seconds=1.9 |
-| `nsdl_fpi` | ok | n=11, last=2026-11, backfill_remaining=19, seconds=13.5 |
-| `india_misc` | **FAILED** | FetchError: india_misc: no sub-feed produced any output |
-| `market` | ok | 27 series, seconds=43.3 |
-| `india_external` | ok | n=3, seconds=1.6 |
-| `official_rates` | ok | n=3, seconds=32.4 |
-
-## Errors
-
-- **india_misc** — source failed: FetchError: india_misc: no sub-feed produced any output
-- **rbi_wss** — source failed: FetchError: WSS index unreachable: HTTP 418 for https://www.rbi.org.in/Scripts/WSSViewDetail.aspx?TYPE=Section&PARAM1=2
+| `rbi_forward_book` | ok | n_months=167, parsed=163, last=2026-10, backfill_remaining=0, seconds=9.7 |
+| `rbi_wss` | ok | n_weeks=897, last=2026-12-11, backfill_remaining=0, seconds=6.3 |
+| `rbihub` | ok | 4 series, seconds=1.1 |
+| `nsdl_fpi` | ok | n=11, last=2026-11, backfill_remaining=19, seconds=22.3 |
+| `india_misc` | ok | seconds=8.1 |
+| `market` | ok | 27 series, seconds=43.2 |
+| `india_external` | ok | n=3, seconds=1.2 |
+| `official_rates` | ok | n=3, seconds=94.5 |
 
 ## Warnings
 
-- *india_misc* — NSE option chain unavailable this run (HTTP 403 for https://www.nseindia.com/api/option-chain-currency?symbol=USDINR) — IV history is append-only, a missed day is a permanent gap
+- *india_misc* — very few strikes carry open interest — post-Apr-2024 liquidity is thin; treat IV-derived factors with suspicion
 - *india_misc* — WPI 2022-23 base file not found for any recent month (site is known to be flaky — retry next run)
 - *india_misc* — WPI 2011-12 base (needed for the pre-Apr-2023 splice) not found in the last 5 months — series may be discontinued
 - *market* — DGS10 (US 10y CMT, daily) unavailable from FRED: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20) | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)
 - *market* — coverage gaps (8): DGS10, DGS2, DFII10, DFF, DTWEXBGS, BAMLEMCBPIOAS, TRESEGINM052N, RBINBIS — FRED-only series, no mirror exists; retried next run
-- *rbi_forward_book* — 4 months unreachable this run (transport, not missing) — not counted against the retry cap
 - *rbi_forward_book* — 142 months given up on after 3 confirmed-absent probes: 2001-06, 2001-07, 2001-08, 2001-09, 2001-10, 2001-11, 2001-12, 2002-01...
 - *nsdl_fpi* — 2021: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
 - *nsdl_fpi* — 2022: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
@@ -66,7 +60,7 @@ FRED-only series unavailable this run (no mirror exists); retried next run:
 | `fx_ZAR` | ZAR per USD | 11776 | 1980-01-02 | 2026-12-18 |
 | `brent_daily` | Brent crude, daily | 9152 | 1987-05-20 | 2026-12-15 |
 | `wti_daily` | WTI crude, daily | 9566 | 1986-01-02 | 2026-12-15 |
-| `vix_daily` | VIX close, daily | 9341 | 1990-01-02 | 2026-12-18 |
+| `vix_daily` | VIX close, daily | 9342 | 1990-01-02 | 2026-12-21 |
 | `gold_monthly` | Gold USD/oz, monthly | 2327 | 1833-01 | 2026-11 |
 | `us_cpi_monthly` | US CPI, monthly | 1366 | 1913-01-01 | 2026-11-01 |
 | `us_10y_monthly` | US 10y yield, monthly | 884 | 1953-04-01 | 2026-11-01 |
