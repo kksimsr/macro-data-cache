@@ -1,17 +1,17 @@
 # Data manifest
 
-Last run: **2026-12-23T09:01:49+00:00** · 186.4s · 0 errors, 11 warnings
+Last run: **2026-12-24T09:13:10+00:00** · 254.7s · 0 errors, 11 warnings
 
 | source | status | detail |
 |---|---|---|
-| `rbi_forward_book` | ok | n_months=167, parsed=163, last=2026-10, backfill_remaining=0, seconds=9.7 |
-| `rbi_wss` | ok | n_weeks=897, last=2026-12-11, backfill_remaining=0, seconds=6.3 |
-| `rbihub` | ok | 4 series, seconds=1.1 |
-| `nsdl_fpi` | ok | n=11, last=2026-11, backfill_remaining=19, seconds=22.3 |
-| `india_misc` | ok | seconds=8.1 |
-| `market` | ok | 27 series, seconds=43.2 |
-| `india_external` | ok | n=3, seconds=1.2 |
-| `official_rates` | ok | n=3, seconds=94.5 |
+| `rbi_forward_book` | ok | n_months=167, parsed=163, last=2026-10, backfill_remaining=0, seconds=78.1 |
+| `rbi_wss` | ok | n_weeks=897, last=2026-12-11, backfill_remaining=0, seconds=7.0 |
+| `rbihub` | ok | 4 series, seconds=1.4 |
+| `nsdl_fpi` | ok | n=11, last=2026-11, backfill_remaining=19, seconds=109.3 |
+| `india_misc` | ok | seconds=7.6 |
+| `market` | ok | 27 series, seconds=42.9 |
+| `india_external` | ok | n=3, seconds=1.3 |
+| `official_rates` | ok | n=3, seconds=7.0 |
 
 ## Warnings
 
@@ -24,8 +24,8 @@ Last run: **2026-12-23T09:01:49+00:00** · 186.4s · 0 errors, 11 warnings
 - *nsdl_fpi* — 2021: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
 - *nsdl_fpi* — 2022: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
 - *nsdl_fpi* — 2023: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
-- *nsdl_fpi* — 2024: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
-- *nsdl_fpi* — 2025: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
+- *nsdl_fpi* — 2024: postback refused (ReadTimeout) — historical backfill needs a browser; the current year is unaffected
+- *nsdl_fpi* — 2025: skipped, out of time budget
 
 ## Coverage gaps
 
@@ -58,9 +58,9 @@ FRED-only series unavailable this run (no mirror exists); retried next run:
 | `fx_THB` | THB per USD | 11452 | 1981-01-02 | 2026-12-18 |
 | `fx_TWD` | TWD per USD | 10546 | 1983-10-03 | 2026-12-18 |
 | `fx_ZAR` | ZAR per USD | 11776 | 1980-01-02 | 2026-12-18 |
-| `brent_daily` | Brent crude, daily | 9152 | 1987-05-20 | 2026-12-15 |
-| `wti_daily` | WTI crude, daily | 9566 | 1986-01-02 | 2026-12-15 |
-| `vix_daily` | VIX close, daily | 9342 | 1990-01-02 | 2026-12-21 |
+| `brent_daily` | Brent crude, daily | 9157 | 1987-05-20 | 2026-12-22 |
+| `wti_daily` | WTI crude, daily | 9571 | 1986-01-02 | 2026-12-22 |
+| `vix_daily` | VIX close, daily | 9343 | 1990-01-02 | 2026-12-22 |
 | `gold_monthly` | Gold USD/oz, monthly | 2327 | 1833-01 | 2026-11 |
 | `us_cpi_monthly` | US CPI, monthly | 1366 | 1913-01-01 | 2026-11-01 |
 | `us_10y_monthly` | US 10y yield, monthly | 884 | 1953-04-01 | 2026-11-01 |
