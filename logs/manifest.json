@@ -1,7 +1,7 @@
 {
-  "run_started_utc": "2026-12-26T08:54:33+00:00",
-  "run_finished_utc": "2026-12-26T08:56:09+00:00",
-  "duration_s": 95.5,
+  "run_started_utc": "2026-12-27T09:13:17+00:00",
+  "run_finished_utc": "2026-12-27T09:16:18+00:00",
+  "duration_s": 181.6,
   "sources": {
     "rbi_forward_book": {
       "status": "ok",
@@ -12,7 +12,7 @@
       "parsed": 163,
       "backfill_remaining": 0,
       "last": "2026-10",
-      "seconds": 8.8
+      "seconds": 7.8
     },
     "rbi_wss": {
       "status": "ok",
@@ -22,7 +22,7 @@
       "n_weeks": 898,
       "last": "2026-12-18",
       "backfill_remaining": 0,
-      "seconds": 6.5
+      "seconds": 4.9
     },
     "rbihub": {
       "status": "ok",
@@ -54,7 +54,7 @@
           "last": "Sep"
         }
       },
-      "seconds": 0.3
+      "seconds": 0.6
     },
     "nsdl_fpi": {
       "status": "ok",
@@ -64,14 +64,14 @@
       "n": 11,
       "last": "2026-11",
       "backfill_remaining": 19,
-      "seconds": 24.7
+      "seconds": 111.5
     },
     "india_misc": {
       "status": "ok",
       "files": [
         "data/india/usdinr_option_iv_log.csv"
       ],
-      "seconds": 7.9
+      "seconds": 8.5
     },
     "market": {
       "status": "ok",
@@ -233,13 +233,13 @@
         },
         "brent_daily": {
           "label": "Brent crude, daily",
-          "n": 9157,
+          "n": 10047,
           "first": "1987-05-20",
           "last": "2026-12-22"
         },
         "wti_daily": {
           "label": "WTI crude, daily",
-          "n": 9571,
+          "n": 10314,
           "first": "1986-01-02",
           "last": "2026-12-22"
         },
@@ -278,7 +278,7 @@
         "TRESEGINM052N",
         "RBINBIS"
       ],
-      "seconds": 42.5
+      "seconds": 43.3
     },
     "india_external": {
       "status": "ok",
@@ -303,7 +303,7 @@
         "data/india/fpi_monthly_rbi.csv"
       ],
       "n": 3,
-      "seconds": 0.3
+      "seconds": 1.2
     },
     "official_rates": {
       "status": "ok",
@@ -314,7 +314,7 @@
       ],
       "n": 3,
       "failed": [],
-      "seconds": 4.5
+      "seconds": 3.8
     }
   },
   "dq": {
@@ -349,7 +349,7 @@
       {
         "level": "note",
         "source": "market",
-        "msg": "FRED circuit breaker open after 135 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
+        "msg": "FRED circuit breaker open after 136 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
       },
       {
         "level": "warn",
@@ -379,7 +379,7 @@
       {
         "level": "note",
         "source": "rbi_wss_reserves",
-        "msg": "898 weeks (units US$ mn, dated by as-on not publication); 1 new; ~0 to backfill"
+        "msg": "898 weeks (units US$ mn, dated by as-on not publication); 0 new; ~0 to backfill"
       },
       {
         "level": "note",
@@ -419,12 +419,12 @@
       {
         "level": "warn",
         "source": "nsdl_fpi",
-        "msg": "2024: postback refused (ConnectionError) \u2014 historical backfill needs a browser; the current year is unaffected"
+        "msg": "2024: postback refused (ReadTimeout) \u2014 historical backfill needs a browser; the current year is unaffected"
       },
       {
         "level": "warn",
         "source": "nsdl_fpi",
-        "msg": "2025: postback refused (ConnectionError) \u2014 historical backfill needs a browser; the current year is unaffected"
+        "msg": "2025: skipped, out of time budget"
       },
       {
         "level": "note",
