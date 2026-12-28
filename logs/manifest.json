@@ -1,7 +1,7 @@
 {
-  "run_started_utc": "2026-12-27T09:13:17+00:00",
-  "run_finished_utc": "2026-12-27T09:16:18+00:00",
-  "duration_s": 181.6,
+  "run_started_utc": "2026-12-28T10:08:03+00:00",
+  "run_finished_utc": "2026-12-28T10:10:21+00:00",
+  "duration_s": 138.0,
   "sources": {
     "rbi_forward_book": {
       "status": "ok",
@@ -12,7 +12,7 @@
       "parsed": 163,
       "backfill_remaining": 0,
       "last": "2026-10",
-      "seconds": 7.8
+      "seconds": 9.3
     },
     "rbi_wss": {
       "status": "ok",
@@ -22,7 +22,7 @@
       "n_weeks": 898,
       "last": "2026-12-18",
       "backfill_remaining": 0,
-      "seconds": 4.9
+      "seconds": 4.2
     },
     "rbihub": {
       "status": "ok",
@@ -54,7 +54,7 @@
           "last": "Sep"
         }
       },
-      "seconds": 0.6
+      "seconds": 0.4
     },
     "nsdl_fpi": {
       "status": "ok",
@@ -64,14 +64,14 @@
       "n": 11,
       "last": "2026-11",
       "backfill_remaining": 19,
-      "seconds": 111.5
+      "seconds": 66.2
     },
     "india_misc": {
       "status": "ok",
       "files": [
         "data/india/usdinr_option_iv_log.csv"
       ],
-      "seconds": 8.5
+      "seconds": 8.4
     },
     "market": {
       "status": "ok",
@@ -278,7 +278,7 @@
         "TRESEGINM052N",
         "RBINBIS"
       ],
-      "seconds": 43.3
+      "seconds": 41.8
     },
     "india_external": {
       "status": "ok",
@@ -303,7 +303,7 @@
         "data/india/fpi_monthly_rbi.csv"
       ],
       "n": 3,
-      "seconds": 1.2
+      "seconds": 0.7
     },
     "official_rates": {
       "status": "ok",
@@ -314,7 +314,7 @@
       ],
       "n": 3,
       "failed": [],
-      "seconds": 3.8
+      "seconds": 7.0
     }
   },
   "dq": {
@@ -324,7 +324,7 @@
       {
         "level": "note",
         "source": "india_misc",
-        "msg": "NSE IV: 1556 strike-legs captured, 7 with open interest"
+        "msg": "NSE IV: 8 strike-legs captured, 7 with open interest"
       },
       {
         "level": "warn",
@@ -349,7 +349,7 @@
       {
         "level": "note",
         "source": "market",
-        "msg": "FRED circuit breaker open after 136 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
+        "msg": "FRED circuit breaker open after 137 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
       },
       {
         "level": "warn",
@@ -414,12 +414,12 @@
       {
         "level": "warn",
         "source": "nsdl_fpi",
-        "msg": "2023: postback refused (ConnectionError) \u2014 historical backfill needs a browser; the current year is unaffected"
+        "msg": "2023: postback refused (ReadTimeout) \u2014 historical backfill needs a browser; the current year is unaffected"
       },
       {
         "level": "warn",
         "source": "nsdl_fpi",
-        "msg": "2024: postback refused (ReadTimeout) \u2014 historical backfill needs a browser; the current year is unaffected"
+        "msg": "2024: postback refused (ConnectionError) \u2014 historical backfill needs a browser; the current year is unaffected"
       },
       {
         "level": "warn",

@@ -1,17 +1,17 @@
 # Data manifest
 
-Last run: **2026-12-27T09:16:18+00:00** · 181.6s · 0 errors, 11 warnings
+Last run: **2026-12-28T10:10:21+00:00** · 138.0s · 0 errors, 11 warnings
 
 | source | status | detail |
 |---|---|---|
-| `rbi_forward_book` | ok | n_months=167, parsed=163, last=2026-10, backfill_remaining=0, seconds=7.8 |
-| `rbi_wss` | ok | n_weeks=898, last=2026-12-18, backfill_remaining=0, seconds=4.9 |
-| `rbihub` | ok | 4 series, seconds=0.6 |
-| `nsdl_fpi` | ok | n=11, last=2026-11, backfill_remaining=19, seconds=111.5 |
-| `india_misc` | ok | seconds=8.5 |
-| `market` | ok | 27 series, seconds=43.3 |
-| `india_external` | ok | n=3, seconds=1.2 |
-| `official_rates` | ok | n=3, seconds=3.8 |
+| `rbi_forward_book` | ok | n_months=167, parsed=163, last=2026-10, backfill_remaining=0, seconds=9.3 |
+| `rbi_wss` | ok | n_weeks=898, last=2026-12-18, backfill_remaining=0, seconds=4.2 |
+| `rbihub` | ok | 4 series, seconds=0.4 |
+| `nsdl_fpi` | ok | n=11, last=2026-11, backfill_remaining=19, seconds=66.2 |
+| `india_misc` | ok | seconds=8.4 |
+| `market` | ok | 27 series, seconds=41.8 |
+| `india_external` | ok | n=3, seconds=0.7 |
+| `official_rates` | ok | n=3, seconds=7.0 |
 
 ## Warnings
 
@@ -23,8 +23,8 @@ Last run: **2026-12-27T09:16:18+00:00** · 181.6s · 0 errors, 11 warnings
 - *rbi_forward_book* — 143 months given up on after 3 confirmed-absent probes: 2001-06, 2001-07, 2001-08, 2001-09, 2001-10, 2001-11, 2001-12, 2002-01...
 - *nsdl_fpi* — 2021: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
 - *nsdl_fpi* — 2022: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
-- *nsdl_fpi* — 2023: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
-- *nsdl_fpi* — 2024: postback refused (ReadTimeout) — historical backfill needs a browser; the current year is unaffected
+- *nsdl_fpi* — 2023: postback refused (ReadTimeout) — historical backfill needs a browser; the current year is unaffected
+- *nsdl_fpi* — 2024: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
 - *nsdl_fpi* — 2025: skipped, out of time budget
 
 ## Coverage gaps
