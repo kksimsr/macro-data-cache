@@ -1,7 +1,7 @@
 {
-  "run_started_utc": "2026-12-28T10:08:03+00:00",
-  "run_finished_utc": "2026-12-28T10:10:21+00:00",
-  "duration_s": 138.0,
+  "run_started_utc": "2026-12-29T09:52:24+00:00",
+  "run_finished_utc": "2026-12-29T09:55:21+00:00",
+  "duration_s": 176.4,
   "sources": {
     "rbi_forward_book": {
       "status": "ok",
@@ -12,7 +12,7 @@
       "parsed": 163,
       "backfill_remaining": 0,
       "last": "2026-10",
-      "seconds": 9.3
+      "seconds": 7.3
     },
     "rbi_wss": {
       "status": "ok",
@@ -22,7 +22,7 @@
       "n_weeks": 898,
       "last": "2026-12-18",
       "backfill_remaining": 0,
-      "seconds": 4.2
+      "seconds": 4.3
     },
     "rbihub": {
       "status": "ok",
@@ -64,14 +64,14 @@
       "n": 11,
       "last": "2026-11",
       "backfill_remaining": 19,
-      "seconds": 66.2
+      "seconds": 109.9
     },
     "india_misc": {
       "status": "ok",
       "files": [
         "data/india/usdinr_option_iv_log.csv"
       ],
-      "seconds": 8.4
+      "seconds": 8.9
     },
     "market": {
       "status": "ok",
@@ -107,129 +107,129 @@
       "series": {
         "fx_AUD": {
           "label": "AUD per USD",
-          "n": 14026,
+          "n": 14030,
           "first": "1971-01-04",
-          "last": "2026-12-18"
+          "last": "2026-12-24"
         },
         "fx_BRL": {
           "label": "BRL per USD",
-          "n": 8016,
+          "n": 8020,
           "first": "1995-01-02",
-          "last": "2026-12-18"
+          "last": "2026-12-24"
         },
         "fx_CAD": {
           "label": "CAD per USD",
-          "n": 14039,
+          "n": 14043,
           "first": "1971-01-04",
-          "last": "2026-12-18"
+          "last": "2026-12-24"
         },
         "fx_CHF": {
           "label": "CHF per USD",
-          "n": 14033,
+          "n": 14037,
           "first": "1971-01-04",
-          "last": "2026-12-18"
+          "last": "2026-12-24"
         },
         "fx_CNY": {
           "label": "CNY per USD",
-          "n": 11473,
+          "n": 11477,
           "first": "1981-01-02",
-          "last": "2026-12-18"
+          "last": "2026-12-24"
         },
         "fx_DKK": {
           "label": "DKK per USD",
-          "n": 14032,
+          "n": 14036,
           "first": "1971-01-04",
-          "last": "2026-12-18"
+          "last": "2026-12-24"
         },
         "fx_EUR": {
           "label": "EUR per USD",
-          "n": 7012,
+          "n": 7016,
           "first": "1999-01-04",
-          "last": "2026-12-18"
+          "last": "2026-12-24"
         },
         "fx_GBP": {
           "label": "GBP per USD",
-          "n": 14033,
+          "n": 14037,
           "first": "1971-01-04",
-          "last": "2026-12-18"
+          "last": "2026-12-24"
         },
         "fx_HKD": {
           "label": "HKD per USD",
-          "n": 11533,
+          "n": 11537,
           "first": "1981-01-02",
-          "last": "2026-12-18"
+          "last": "2026-12-24"
         },
         "fx_INR": {
           "label": "INR per USD",
-          "n": 13525,
+          "n": 13529,
           "first": "1973-01-02",
-          "last": "2026-12-18"
+          "last": "2026-12-24"
         },
         "fx_JPY": {
           "label": "JPY per USD",
-          "n": 14027,
+          "n": 14031,
           "first": "1971-01-04",
-          "last": "2026-12-18"
+          "last": "2026-12-24"
         },
         "fx_KRW": {
           "label": "KRW per USD",
-          "n": 11419,
+          "n": 11423,
           "first": "1981-04-13",
-          "last": "2026-12-18"
+          "last": "2026-12-24"
         },
         "fx_MXN": {
           "label": "MXN per USD",
-          "n": 8301,
+          "n": 8305,
           "first": "1993-11-08",
-          "last": "2026-12-18"
+          "last": "2026-12-24"
         },
         "fx_MYR": {
           "label": "MYR per USD",
-          "n": 14011,
+          "n": 14015,
           "first": "1971-01-04",
-          "last": "2026-12-18"
+          "last": "2026-12-24"
         },
         "fx_NOK": {
           "label": "NOK per USD",
-          "n": 14032,
+          "n": 14036,
           "first": "1971-01-04",
-          "last": "2026-12-18"
+          "last": "2026-12-24"
         },
         "fx_NZD": {
           "label": "NZD per USD",
-          "n": 14017,
+          "n": 14021,
           "first": "1971-01-04",
-          "last": "2026-12-18"
+          "last": "2026-12-24"
         },
         "fx_SEK": {
           "label": "SEK per USD",
-          "n": 14032,
+          "n": 14036,
           "first": "1971-01-04",
-          "last": "2026-12-18"
+          "last": "2026-12-24"
         },
         "fx_SGD": {
           "label": "SGD per USD",
-          "n": 11532,
+          "n": 11536,
           "first": "1981-01-02",
-          "last": "2026-12-18"
+          "last": "2026-12-24"
         },
         "fx_THB": {
           "label": "THB per USD",
-          "n": 11452,
+          "n": 11456,
           "first": "1981-01-02",
-          "last": "2026-12-18"
+          "last": "2026-12-24"
         },
         "fx_TWD": {
           "label": "TWD per USD",
-          "n": 10546,
+          "n": 10550,
           "first": "1983-10-03",
-          "last": "2026-12-18"
+          "last": "2026-12-24"
         },
         "fx_ZAR": {
           "label": "ZAR per USD",
-          "n": 11776,
+          "n": 11780,
           "first": "1980-01-02",
-          "last": "2026-12-18"
+          "last": "2026-12-24"
         },
         "brent_daily": {
           "label": "Brent crude, daily",
@@ -278,7 +278,7 @@
         "TRESEGINM052N",
         "RBINBIS"
       ],
-      "seconds": 41.8
+      "seconds": 43.1
     },
     "india_external": {
       "status": "ok",
@@ -303,7 +303,7 @@
         "data/india/fpi_monthly_rbi.csv"
       ],
       "n": 3,
-      "seconds": 0.7
+      "seconds": 0.4
     },
     "official_rates": {
       "status": "ok",
@@ -314,7 +314,7 @@
       ],
       "n": 3,
       "failed": [],
-      "seconds": 7.0
+      "seconds": 2.1
     }
   },
   "dq": {
@@ -324,7 +324,7 @@
       {
         "level": "note",
         "source": "india_misc",
-        "msg": "NSE IV: 8 strike-legs captured, 7 with open interest"
+        "msg": "NSE IV: 12 strike-legs captured, 6 with open interest"
       },
       {
         "level": "warn",
@@ -344,12 +344,12 @@
       {
         "level": "note",
         "source": "market",
-        "msg": "FX mirror: 21 currencies; INR 13525 obs to 2026-12-18"
+        "msg": "FX mirror: 21 currencies; INR 13529 obs to 2026-12-24"
       },
       {
         "level": "note",
         "source": "market",
-        "msg": "FRED circuit breaker open after 137 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
+        "msg": "FRED circuit breaker open after 138 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
       },
       {
         "level": "warn",
@@ -419,7 +419,7 @@
       {
         "level": "warn",
         "source": "nsdl_fpi",
-        "msg": "2024: postback refused (ConnectionError) \u2014 historical backfill needs a browser; the current year is unaffected"
+        "msg": "2024: skipped, out of time budget"
       },
       {
         "level": "warn",
@@ -459,7 +459,7 @@
       {
         "level": "note",
         "source": "official_rates",
-        "msg": "ECB reference rates: 7165 days, 1999-01-04 to 2026-12-24, 6 currencies"
+        "msg": "ECB reference rates: 7166 days, 1999-01-04 to 2026-12-28, 6 currencies"
       },
       {
         "level": "note",
@@ -469,12 +469,12 @@
       {
         "level": "note",
         "source": "official_rates",
-        "msg": "treasury 10 Yr: 9251 rows, 1990-01-02 to 2026-12-24, last 5.04"
+        "msg": "treasury 10 Yr: 9252 rows, 1990-01-02 to 2026-12-28, last 5.04"
       },
       {
         "level": "note",
         "source": "official_rates",
-        "msg": "treasury 2 Yr: 9251 rows, 1990-01-02 to 2026-12-24, last 4.85"
+        "msg": "treasury 2 Yr: 9252 rows, 1990-01-02 to 2026-12-28, last 4.85"
       }
     ]
   }
