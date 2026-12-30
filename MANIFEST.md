@@ -1,17 +1,17 @@
 # Data manifest
 
-Last run: **2026-12-29T09:55:21+00:00** · 176.4s · 0 errors, 11 warnings
+Last run: **2026-12-30T09:44:03+00:00** · 99.9s · 0 errors, 11 warnings
 
 | source | status | detail |
 |---|---|---|
-| `rbi_forward_book` | ok | n_months=167, parsed=163, last=2026-10, backfill_remaining=0, seconds=7.3 |
-| `rbi_wss` | ok | n_weeks=898, last=2026-12-18, backfill_remaining=0, seconds=4.3 |
-| `rbihub` | ok | 4 series, seconds=0.4 |
-| `nsdl_fpi` | ok | n=11, last=2026-11, backfill_remaining=19, seconds=109.9 |
-| `india_misc` | ok | seconds=8.9 |
+| `rbi_forward_book` | ok | n_months=167, parsed=163, last=2026-10, backfill_remaining=0, seconds=8.3 |
+| `rbi_wss` | ok | n_weeks=898, last=2026-12-18, backfill_remaining=0, seconds=5.0 |
+| `rbihub` | ok | 4 series, seconds=0.9 |
+| `nsdl_fpi` | ok | n=11, last=2026-11, backfill_remaining=19, seconds=26.5 |
+| `india_misc` | ok | seconds=8.3 |
 | `market` | ok | 27 series, seconds=43.1 |
-| `india_external` | ok | n=3, seconds=0.4 |
-| `official_rates` | ok | n=3, seconds=2.1 |
+| `india_external` | ok | n=3, seconds=1.3 |
+| `official_rates` | ok | n=3, seconds=6.5 |
 
 ## Warnings
 
@@ -23,9 +23,9 @@ Last run: **2026-12-29T09:55:21+00:00** · 176.4s · 0 errors, 11 warnings
 - *rbi_forward_book* — 143 months given up on after 3 confirmed-absent probes: 2001-06, 2001-07, 2001-08, 2001-09, 2001-10, 2001-11, 2001-12, 2002-01...
 - *nsdl_fpi* — 2021: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
 - *nsdl_fpi* — 2022: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
-- *nsdl_fpi* — 2023: postback refused (ReadTimeout) — historical backfill needs a browser; the current year is unaffected
-- *nsdl_fpi* — 2024: skipped, out of time budget
-- *nsdl_fpi* — 2025: skipped, out of time budget
+- *nsdl_fpi* — 2023: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
+- *nsdl_fpi* — 2024: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
+- *nsdl_fpi* — 2025: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
 
 ## Coverage gaps
 
@@ -60,7 +60,7 @@ FRED-only series unavailable this run (no mirror exists); retried next run:
 | `fx_ZAR` | ZAR per USD | 11780 | 1980-01-02 | 2026-12-24 |
 | `brent_daily` | Brent crude, daily | 10047 | 1987-05-20 | 2026-12-22 |
 | `wti_daily` | WTI crude, daily | 10314 | 1986-01-02 | 2026-12-22 |
-| `vix_daily` | VIX close, daily | 9345 | 1990-01-02 | 2026-12-24 |
+| `vix_daily` | VIX close, daily | 9346 | 1990-01-02 | 2026-12-28 |
 | `gold_monthly` | Gold USD/oz, monthly | 2327 | 1833-01 | 2026-11 |
 | `us_cpi_monthly` | US CPI, monthly | 1366 | 1913-01-01 | 2026-11-01 |
 | `us_10y_monthly` | US 10y yield, monthly | 884 | 1953-04-01 | 2026-11-01 |
