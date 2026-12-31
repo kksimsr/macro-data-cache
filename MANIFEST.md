@@ -1,17 +1,17 @@
 # Data manifest
 
-Last run: **2026-12-30T09:44:03+00:00** · 99.9s · 0 errors, 11 warnings
+Last run: **2026-12-31T09:45:01+00:00** · 98.0s · 0 errors, 12 warnings
 
 | source | status | detail |
 |---|---|---|
-| `rbi_forward_book` | ok | n_months=167, parsed=163, last=2026-10, backfill_remaining=0, seconds=8.3 |
-| `rbi_wss` | ok | n_weeks=898, last=2026-12-18, backfill_remaining=0, seconds=5.0 |
-| `rbihub` | ok | 4 series, seconds=0.9 |
-| `nsdl_fpi` | ok | n=11, last=2026-11, backfill_remaining=19, seconds=26.5 |
-| `india_misc` | ok | seconds=8.3 |
-| `market` | ok | 27 series, seconds=43.1 |
-| `india_external` | ok | n=3, seconds=1.3 |
-| `official_rates` | ok | n=3, seconds=6.5 |
+| `rbi_forward_book` | ok | n_months=167, parsed=163, last=2026-10, backfill_remaining=0, seconds=10.1 |
+| `rbi_wss` | ok | n_weeks=898, last=2026-12-18, backfill_remaining=0, seconds=6.2 |
+| `rbihub` | ok | 4 series, seconds=0.3 |
+| `nsdl_fpi` | ok | n=11, last=2026-11, backfill_remaining=19, seconds=23.9 |
+| `india_misc` | ok | seconds=8.6 |
+| `market` | ok | 27 series, seconds=42.6 |
+| `india_external` | ok | n=3, seconds=0.3 |
+| `official_rates` | ok | n=3, seconds=5.8 |
 
 ## Warnings
 
@@ -21,6 +21,7 @@ Last run: **2026-12-30T09:44:03+00:00** · 99.9s · 0 errors, 11 warnings
 - *market* — DGS10 (US 10y CMT, daily) unavailable from FRED: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20) | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)
 - *market* — coverage gaps (8): DGS10, DGS2, DFII10, DFF, DTWEXBGS, BAMLEMCBPIOAS, TRESEGINM052N, RBINBIS — FRED-only series, no mirror exists; retried next run
 - *rbi_forward_book* — 143 months given up on after 3 confirmed-absent probes: 2001-06, 2001-07, 2001-08, 2001-09, 2001-10, 2001-11, 2001-12, 2002-01...
+- *rbihub* — sdmx-forward-premia-inter-bank stale: last obs 2026-09-30 (121d) — mirror lag, patch the tail from another route
 - *nsdl_fpi* — 2021: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
 - *nsdl_fpi* — 2022: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
 - *nsdl_fpi* — 2023: postback refused (ConnectionError) — historical backfill needs a browser; the current year is unaffected
@@ -58,9 +59,9 @@ FRED-only series unavailable this run (no mirror exists); retried next run:
 | `fx_THB` | THB per USD | 11456 | 1981-01-02 | 2026-12-24 |
 | `fx_TWD` | TWD per USD | 10550 | 1983-10-03 | 2026-12-24 |
 | `fx_ZAR` | ZAR per USD | 11780 | 1980-01-02 | 2026-12-24 |
-| `brent_daily` | Brent crude, daily | 10047 | 1987-05-20 | 2026-12-22 |
-| `wti_daily` | WTI crude, daily | 10314 | 1986-01-02 | 2026-12-22 |
-| `vix_daily` | VIX close, daily | 9346 | 1990-01-02 | 2026-12-28 |
+| `brent_daily` | Brent crude, daily | 10050 | 1987-05-20 | 2026-12-29 |
+| `wti_daily` | WTI crude, daily | 10318 | 1986-01-02 | 2026-12-29 |
+| `vix_daily` | VIX close, daily | 9347 | 1990-01-02 | 2026-12-29 |
 | `gold_monthly` | Gold USD/oz, monthly | 2327 | 1833-01 | 2026-11 |
 | `us_cpi_monthly` | US CPI, monthly | 1366 | 1913-01-01 | 2026-11-01 |
 | `us_10y_monthly` | US 10y yield, monthly | 884 | 1953-04-01 | 2026-11-01 |
