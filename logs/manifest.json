@@ -1,7 +1,7 @@
 {
-  "run_started_utc": "2027-01-01T10:01:21+00:00",
-  "run_finished_utc": "2027-01-01T10:02:57+00:00",
-  "duration_s": 96.3,
+  "run_started_utc": "2027-01-02T09:28:27+00:00",
+  "run_finished_utc": "2027-01-02T09:31:57+00:00",
+  "duration_s": 209.9,
   "sources": {
     "rbi_forward_book": {
       "status": "ok",
@@ -12,12 +12,12 @@
       "parsed": 163,
       "backfill_remaining": 0,
       "last": "2026-10",
-      "seconds": 6.4
+      "seconds": 58.9
     },
     "rbi_wss": {
       "status": "failed",
       "error": "FetchError: WSS index unreachable: expected marker 'Foreign Exchange Reserves' absent in https://www.rbi.org.in/Scripts/WSSViewDetail.aspx?TYPE=Section&PARAM1=2",
-      "seconds": 8.3
+      "seconds": 27.3
     },
     "rbihub": {
       "status": "ok",
@@ -49,7 +49,7 @@
           "last": "Sep"
         }
       },
-      "seconds": 0.2
+      "seconds": 0.4
     },
     "nsdl_fpi": {
       "status": "ok",
@@ -59,14 +59,14 @@
       "n": 11,
       "last": "2026-11",
       "backfill_remaining": 20,
-      "seconds": 22.9
+      "seconds": 65.1
     },
     "india_misc": {
       "status": "ok",
       "files": [
         "data/india/usdinr_option_iv_log.csv"
       ],
-      "seconds": 7.4
+      "seconds": 8.0
     },
     "market": {
       "status": "ok",
@@ -240,9 +240,9 @@
         },
         "vix_daily": {
           "label": "VIX close, daily",
-          "n": 9348,
+          "n": 9349,
           "first": "1990-01-02",
-          "last": "2026-12-30"
+          "last": "2026-12-31"
         },
         "gold_monthly": {
           "label": "Gold USD/oz, monthly",
@@ -273,7 +273,7 @@
         "TRESEGINM052N",
         "RBINBIS"
       ],
-      "seconds": 42.5
+      "seconds": 41.9
     },
     "india_external": {
       "status": "ok",
@@ -309,7 +309,7 @@
       ],
       "n": 3,
       "failed": [],
-      "seconds": 8.2
+      "seconds": 7.8
     }
   },
   "dq": {
@@ -319,7 +319,7 @@
       {
         "level": "note",
         "source": "india_misc",
-        "msg": "NSE IV: 2 strike-legs captured, 1 with open interest"
+        "msg": "NSE IV: 1498 strike-legs captured, 1 with open interest"
       },
       {
         "level": "warn",
@@ -344,7 +344,7 @@
       {
         "level": "note",
         "source": "market",
-        "msg": "FRED circuit breaker open after 141 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
+        "msg": "FRED circuit breaker open after 142 failed runs \u2014 probing DGS10 only; full set resumes when it responds"
       },
       {
         "level": "warn",
@@ -384,7 +384,7 @@
       {
         "level": "warn",
         "source": "rbihub",
-        "msg": "sdmx-forward-premia-inter-bank stale: last obs 2026-09-30 (122d) \u2014 mirror lag, patch the tail from another route"
+        "msg": "sdmx-forward-premia-inter-bank stale: last obs 2026-09-30 (123d) \u2014 mirror lag, patch the tail from another route"
       },
       {
         "level": "note",
@@ -414,17 +414,17 @@
       {
         "level": "warn",
         "source": "nsdl_fpi",
-        "msg": "2024: postback refused (ConnectionError) \u2014 historical backfill needs a browser; the current year is unaffected"
+        "msg": "2024: postback refused (ReadTimeout) \u2014 historical backfill needs a browser; the current year is unaffected"
       },
       {
         "level": "warn",
         "source": "nsdl_fpi",
-        "msg": "2025: postback refused (ConnectionError) \u2014 historical backfill needs a browser; the current year is unaffected"
+        "msg": "2025: skipped, out of time budget"
       },
       {
         "level": "warn",
         "source": "nsdl_fpi",
-        "msg": "2026: postback refused (ConnectionError) \u2014 historical backfill needs a browser; the current year is unaffected"
+        "msg": "2026: skipped, out of time budget"
       },
       {
         "level": "warn",
